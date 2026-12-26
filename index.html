@@ -1,0 +1,2268 @@
+
+<!DOCTYPE html>
+<!-- GUIDE RAPIDE DE PUBLICATION :
+     1. Portrait : vérifiez 'assets/photo.png' (ou remplacez HERO_PHOTO_SRC dans le <script>).
+     2. Médias : gardez le dossier 'assets/' au même niveau que ce fichier HTML, en local comme en production.
+     3. CV PDF : placez 'cv-youssef-aziz.pdf' dans le même dossier que ce fichier HTML.
+     4. Réception e-mail directe : créez un formulaire gratuit sur Formspree (https://formspree.io) lié à azizyoussef724@gmail.com et collez son URL dans FORM_ENDPOINT. -->
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0B0E0D" />
+  <title>Youssef AZIZ — Ingénieur d'État en Agronomie | Environnement, EIES, Projets, Marchés &amp; SIG</title>
+  <meta property="og:title" content="Youssef AZIZ — Ingénieur d'État en Agronomie | BET, Conseil &amp; Secteur Privé" />
+  <meta property="og:description" content="Ingénieur Agronome polyvalent (IAV Hassan II) : Environnement &amp; Ressources Naturelles, EIE/EIES (Lois 12-03 &amp; 49-17), Suivi-Évaluation (MEL), Appels d'Offres (Décret 2-22-431) &amp; SIG/Data." />
+  <meta name="description" content="Portfolio professionnel de Youssef AZIZ, Ingénieur d'État en Agronomie (IAV Hassan II). Expertise pour Bureaux d'Études Techniques (BET) et secteur privé : agronomie, ressources naturelles, EIE/EIES, montage &amp; MEL, appels d'offres, géomatique et data science." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Youssef AZIZ",
+    "jobTitle": "Ingénieur d'État en Agronomie",
+    "alumniOf": "Institut Agronomique et Vétérinaire Hassan II (IAV Hassan II)",
+    "address": { "@type": "PostalAddress", "addressLocality": "Rabat", "addressCountry": "MA" },
+    "email": "mailto:azizyoussef724@gmail.com",
+    "telephone": "+212778856744",
+    "sameAs": ["https://www.linkedin.com/in/youssef-aziz/"]
+  }
+  </script>
+
+  <style>
+    :root {
+      --obsidian: #0B0E0D;
+      --obsidian-2: #121715;
+      --obsidian-3: #1A211E;
+      --ivory: #F5F0E6;
+      --ivory-2: #EDE5D6;
+      --paper: #FAF7F1;
+      --brass: #C9A46C;
+      --brass-bright: #DFBE8A;
+      --brass-soft: rgba(201, 164, 108, 0.14);
+      --copper: #C4633F;
+      --cypress: #24473B;
+      --ink: #161A18;
+      --ink-muted: #4C5550;
+      --light-ink: #F2ECE1;
+      --light-muted: #AEB6B1;
+      --line-dark: rgba(201, 164, 108, 0.22);
+      --line-light: rgba(22, 26, 24, 0.12);
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+      --shadow-card: 0 18px 44px rgba(22, 26, 24, 0.06);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      background: var(--obsidian);
+      color: var(--light-ink);
+      line-height: 1.65;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+    body.modal-open { overflow: hidden; }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; }
+    [hidden] { display: none !important; }
+    a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, [tabindex]:focus-visible {
+      outline: 2px solid var(--brass);
+      outline-offset: 2px;
+    }
+
+    .container { width: min(1200px, 90%); margin-inline: auto; }
+    .mono { font-family: 'JetBrains Mono', monospace; }
+    section[id], div[id="ch3"] { scroll-margin-top: 88px; }
+
+    .skip-link {
+      position: fixed; left: 16px; top: -60px; z-index: 200;
+      padding: 9px 16px; border-radius: 999px; background: var(--brass); color: var(--obsidian);
+      font-weight: 700; font-size: 0.82rem; transition: top 0.2s ease;
+    }
+    .skip-link:focus { top: 16px; }
+
+    @keyframes spinSlow { to { transform: rotate(360deg); } }
+    @keyframes fadeSlide { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes marquee { to { transform: translateX(-50%); } }
+    @keyframes pulseScale {
+      0%, 100% { transform: scale(1); opacity: 0.72; }
+      50% { transform: scale(1.48); opacity: 0.14; }
+    }
+    @keyframes statusBeat {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.45); }
+      60% { box-shadow: 0 0 0 7px rgba(74, 222, 128, 0); }
+    }
+
+    /* Curseur discret desktop */
+    .cursor-aura {
+      position: fixed; top: 0; left: 0; width: 30px; height: 30px;
+      border-radius: 50%; border: 1.2px solid rgba(201, 164, 108, 0.46);
+      pointer-events: none; z-index: 150; transform: translate(-50%, -50%);
+      transition: width 0.22s var(--ease), height 0.22s var(--ease), border-color 0.2s ease, background 0.2s ease, opacity 0.2s ease;
+      opacity: 0;
+    }
+    .cursor-aura.active { opacity: 1; }
+    .cursor-aura.hovered { width: 46px; height: 46px; border-color: var(--copper); background: rgba(196, 99, 63, 0.08); }
+    @media (hover: none), (pointer: coarse) { .cursor-aura { display: none; } }
+
+    /* Navigation flottante */
+    .floating-nav-wrap {
+      position: fixed; top: 16px; left: 0; right: 0; z-index: 80;
+      display: flex; justify-content: center; pointer-events: none;
+    }
+    .floating-nav {
+      pointer-events: auto; position: relative;
+      display: flex; align-items: center; gap: 14px;
+      padding: 8px 10px 8px 16px; border-radius: 999px;
+      background: rgba(12, 16, 15, 0.86);
+      backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(201, 164, 108, 0.28);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.42);
+      max-width: 94vw;
+      transition: border-color 0.3s ease, background 0.3s ease;
+    }
+    .floating-nav.scrolled {
+      background: rgba(11, 14, 13, 0.95);
+      border-color: rgba(201, 164, 108, 0.42);
+    }
+    .nav-progress {
+      position: absolute; bottom: 0; left: 14px; right: 14px; height: 2px;
+      border-radius: 999px; overflow: hidden; pointer-events: none;
+    }
+    .nav-progress-bar {
+      height: 100%; width: 0%;
+      background: linear-gradient(90deg, var(--brass), var(--copper));
+      transition: width 0.08s linear;
+    }
+    .brand {
+      display: flex; align-items: center; gap: 10px;
+      font-family: 'Fraunces', serif; font-size: 1.02rem; color: var(--light-ink); white-space: nowrap;
+    }
+    .brand-seal {
+      width: 30px; height: 30px; border-radius: 50%; border: 1px solid var(--brass);
+      display: grid; place-items: center; font-size: 0.75rem; font-weight: 700;
+      color: var(--brass); background: rgba(201, 164, 108, 0.11);
+    }
+    .nav-links { display: flex; align-items: center; gap: 3px; }
+    .nav-links a {
+      padding: 7px 12px; border-radius: 999px; font-size: 0.82rem; font-weight: 500;
+      color: var(--light-muted); transition: color 0.2s ease, background 0.25s ease; white-space: nowrap;
+    }
+    .nav-links a:hover, .nav-links a.active { color: var(--light-ink); background: rgba(201, 164, 108, 0.17); }
+    .nav-links a.nav-cta-mobile { display: none; }
+    .nav-cta {
+      padding: 8px 16px; border-radius: 999px;
+      background: linear-gradient(135deg, var(--brass-bright), #B18448); color: var(--obsidian);
+      font-size: 0.82rem; font-weight: 700; white-space: nowrap;
+      transition: transform 0.2s var(--ease), box-shadow 0.2s ease;
+    }
+    .nav-cta:hover { transform: translateY(-1px); box-shadow: 0 8px 22px rgba(201, 164, 108, 0.36); }
+    .nav-toggle {
+      display: none; background: none; border: 1px solid rgba(201, 164, 108, 0.35);
+      color: var(--brass); border-radius: 999px; padding: 6px 12px; font-size: 0.8rem; font-weight: 600; cursor: pointer;
+    }
+
+    /* Boussole latérale desktop */
+    .chapter-rail {
+      position: fixed; right: 20px; top: 50%; transform: translateY(-50%); z-index: 70;
+      display: flex; flex-direction: column; gap: 12px; padding: 12px 8px;
+      border-radius: 999px; background: rgba(14, 18, 17, 0.74);
+      backdrop-filter: blur(10px); border: 1px solid rgba(201, 164, 108, 0.24);
+    }
+    .rail-dot {
+      position: relative; width: 10px; height: 10px; border-radius: 50%;
+      background: rgba(242, 236, 225, 0.25); transition: transform 0.25s var(--ease), background 0.25s ease;
+    }
+    .rail-dot.active { background: var(--brass); transform: scale(1.35); }
+    .rail-dot::before {
+      content: attr(data-label); position: absolute; right: 22px; top: 50%;
+      transform: translateY(-50%) translateX(6px); padding: 4px 10px; border-radius: 7px;
+      background: var(--obsidian-2); border: 1px solid var(--line-dark); color: var(--brass);
+      font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; white-space: nowrap;
+      opacity: 0; pointer-events: none; transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+    .rail-dot:hover::before { opacity: 1; transform: translateY(-50%) translateX(0); }
+
+    /* CHAPITRE 01 : HERO PROFIL STRUCTURÉ */
+    .hero {
+      position: relative; min-height: 100svh; display: flex; flex-direction: column; justify-content: space-between;
+      padding: clamp(72px, 9vh, 84px) 0 0;
+      background:
+        radial-gradient(circle at 80% 24%, rgba(196, 99, 63, 0.16) 0%, transparent 45%),
+        radial-gradient(circle at 14% 72%, rgba(36, 71, 59, 0.38) 0%, transparent 52%),
+        repeating-linear-gradient(90deg, rgba(201, 164, 108, 0.025) 0 1px, transparent 1px 120px),
+        var(--obsidian);
+      overflow: hidden;
+    }
+    .astrolabe {
+      position: absolute; right: -120px; top: -60px; width: min(740px, 70vw); height: min(740px, 70vw);
+      opacity: 0.18; pointer-events: none;
+    }
+    .astrolabe .ring-1 { transform-origin: 400px 400px; animation: spinSlow 95s linear infinite; }
+    .astrolabe .ring-2 { transform-origin: 400px 400px; animation: spinSlow 60s linear infinite reverse; }
+
+    .hero-grid {
+      position: relative; z-index: 2; margin-block: auto;
+      display: grid; grid-template-columns: minmax(0, 1.38fr) minmax(260px, 0.62fr);
+      gap: 14px 38px; align-items: center; padding-bottom: 12px;
+    }
+    .chapter-tag {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; letter-spacing: 0.13em;
+      text-transform: uppercase; color: var(--brass); margin-bottom: 10px;
+    }
+    .chapter-tag .pulse {
+      width: 8px; height: 8px; border-radius: 50%; background: #4ADE80;
+      animation: statusBeat 2.2s ease-out infinite;
+    }
+    .hero h1 {
+      margin: 0 0 8px; font-family: 'Fraunces', Georgia, serif;
+      font-size: clamp(2.55rem, 5.2vw, 4.5rem); font-weight: 600; line-height: 0.96;
+      letter-spacing: -0.025em; color: var(--light-ink);
+    }
+    .hero h1 em { font-style: italic; color: var(--brass); font-weight: 400; }
+    .hero-role {
+      margin: 0 0 16px; font-family: 'Fraunces', serif; font-size: clamp(1.08rem, 1.8vw, 1.36rem);
+      color: var(--ivory-2); font-weight: 400;
+    }
+    .hero-role strong { color: var(--brass); font-weight: 600; }
+
+    .hero-lead {
+      margin: 0 0 26px; max-width: 64ch; font-size: 0.97rem; line-height: 1.72; color: #CDD4CF;
+    }
+
+    .hero-cta-row { display: flex; flex-wrap: wrap; gap: 11px; margin-bottom: 6px; }
+
+    .btn-luxury {
+      display: inline-flex; align-items: center; gap: 9px; padding: 12px 22px;
+      border-radius: 999px; font-weight: 600; font-size: 0.89rem; cursor: pointer;
+      border: 1px solid transparent; transition: transform 0.22s var(--ease), box-shadow 0.22s ease, background 0.22s ease, border-color 0.22s ease;
+    }
+    .btn-luxury:hover { transform: translateY(-2px); }
+    .btn-brass {
+      background: linear-gradient(135deg, var(--brass-bright), #B48445); color: var(--obsidian);
+      box-shadow: 0 12px 28px rgba(201, 164, 108, 0.26);
+    }
+    .btn-brass:hover { box-shadow: 0 16px 34px rgba(201, 164, 108, 0.36); }
+    .btn-copper-outline { background: transparent; border-color: rgba(201, 164, 108, 0.45); color: var(--light-ink); }
+    .btn-copper-outline:hover { background: rgba(201, 164, 108, 0.12); border-color: var(--brass); }
+    .btn-subtle { background: rgba(255, 255, 255, 0.05); border-color: rgba(255, 255, 255, 0.15); color: var(--light-ink); }
+    .btn-subtle:hover { background: rgba(255, 255, 255, 0.12); }
+
+    /* Bande sous le profil : uniquement les titres professionnels (sans descriptions) */
+    .hero-pro-band {
+      grid-column: 1 / -1;
+      display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+      padding: 15px 8px; border: 1px solid var(--line-dark); border-radius: 16px;
+      background: linear-gradient(110deg, rgba(201, 164, 108, 0.08), rgba(255, 255, 255, 0.015));
+    }
+    .pro-item {
+      min-width: 0; padding: 4px 16px; display: flex; align-items: center; justify-content: center; text-align: center;
+    }
+    .pro-item + .pro-item { border-left: 1px solid var(--line-dark); }
+    .pro-item strong {
+      font-family: 'Fraunces', serif; font-size: 1.06rem; font-weight: 600;
+      color: var(--brass); line-height: 1.25;
+    }
+
+    /* Portrait Arche */
+    .arch-wrap { position: relative; display: flex; flex-direction: column; align-items: center; }
+    .arch-ornament { position: relative; width: min(326px, 100%); padding: 15px; }
+    .arch-wire {
+      position: absolute; inset: 0; border-radius: 185px 185px 24px 24px;
+      border: 1px solid rgba(201, 164, 108, 0.44); pointer-events: none;
+    }
+    .arch-wire::before {
+      content: '✦'; position: absolute; top: -10px; left: 50%; transform: translateX(-50%);
+      background: var(--obsidian); padding: 0 8px; color: var(--brass); font-size: 0.8rem;
+    }
+    .arch-frame {
+      position: relative; width: 100%; aspect-ratio: 3 / 3.85; border-radius: 170px 170px 18px 18px;
+      overflow: hidden; background: linear-gradient(165deg, #161E1B 0%, #0D1110 100%);
+      border: 1px solid rgba(201, 164, 108, 0.28); box-shadow: 0 32px 70px rgba(0, 0, 0, 0.55);
+    }
+    .arch-frame::after {
+      content: ''; position: absolute; right: 0; bottom: 0; left: 0; height: 22%;
+      background: linear-gradient(to bottom, transparent, rgba(11, 14, 13, 0.85));
+      pointer-events: none;
+    }
+    .arch-frame img { width: 100%; height: 100%; object-fit: cover; }
+    .arch-crest {
+      width: 100%; height: 100%; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; text-align: center; padding: 26px; position: relative;
+      background:
+        radial-gradient(circle at 50% 35%, rgba(201, 164, 108, 0.14), transparent 65%),
+        radial-gradient(circle at 50% 85%, rgba(36, 71, 59, 0.38), transparent 60%);
+    }
+    .arch-crest svg.topo-bg { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0.36; pointer-events: none; }
+    .crest-seal {
+      position: relative; z-index: 2; width: 96px; height: 96px; border-radius: 50%;
+      border: 1px solid var(--brass); display: grid; place-items: center;
+      font-family: 'Fraunces', serif; font-size: 2rem; color: var(--brass);
+      background: rgba(11, 14, 13, 0.78); margin-bottom: 16px;
+      box-shadow: 0 0 0 8px rgba(201, 164, 108, 0.06);
+    }
+    .arch-crest strong { position: relative; z-index: 2; font-family: 'Fraunces', serif; font-size: 1.08rem; color: var(--light-ink); }
+    .arch-crest span { position: relative; z-index: 2; font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; color: var(--brass); letter-spacing: 0.12em; text-transform: uppercase; margin-top: 6px; }
+    .arch-crest small { position: relative; z-index: 2; margin-top: 12px; font-size: 0.74rem; color: var(--light-muted); max-width: 25ch; }
+
+    .arch-meta-badge {
+      margin-top: -16px; position: relative; z-index: 3; display: inline-flex; align-items: center; gap: 9px;
+      padding: 8px 16px; border-radius: 999px; background: var(--obsidian-3);
+      border: 1px solid var(--brass); font-family: 'JetBrains Mono', monospace; font-size: 0.73rem;
+      color: var(--light-ink); text-align: center; box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+    }
+
+    .marquee-wrap {
+      position: relative; z-index: 2; border-block: 1px solid var(--line-dark);
+      background: rgba(201, 164, 108, 0.05); padding: 12px 0; overflow: hidden; display: flex;
+    }
+    .marquee-track {
+      display: flex; gap: 32px; white-space: nowrap; animation: marquee 38s linear infinite;
+      font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; letter-spacing: 0.12em;
+      text-transform: uppercase; color: var(--brass);
+    }
+    .marquee-wrap:hover .marquee-track { animation-play-state: paused; }
+
+    /* BANDES IVOIRE & PAPIER */
+    .ivory-band { background: var(--ivory); color: var(--ink); padding: 86px 0; }
+    .paper-band { background: var(--paper); color: var(--ink); padding: 86px 0; border-top: 1px solid var(--line-light); }
+    .editorial-head {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end;
+      gap: 20px; margin-bottom: 34px;
+    }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; letter-spacing: 0.16em;
+      text-transform: uppercase; color: var(--copper); font-weight: 600; margin-bottom: 8px;
+    }
+    .eyebrow::after { content: ''; width: 32px; height: 1px; background: var(--copper); opacity: 0.6; }
+    .ivory-band h2, .paper-band h2 {
+      margin: 0; font-family: 'Fraunces', serif; font-size: clamp(2rem, 3.6vw, 2.95rem);
+      font-weight: 600; line-height: 1.06; color: var(--ink);
+    }
+    .ivory-band h2 em, .paper-band h2 em { font-style: italic; color: var(--copper); font-weight: 400; }
+    .head-sub { margin: 8px 0 0; max-width: 64ch; color: var(--ink-muted); font-size: 0.96rem; }
+
+    .spotlight-card { position: relative; --mx: 50%; --my: 50%; }
+    .spotlight-card::after {
+      content: ''; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+      background: radial-gradient(360px circle at var(--mx) var(--my), rgba(201, 164, 108, 0.12), transparent 65%);
+      opacity: 0; transition: opacity 0.3s ease;
+    }
+    .spotlight-card:hover::after { opacity: 1; }
+
+    /* CHAPITRE 02 : 4 Piliers Offre BET & Entreprises */
+    .bet-pillars-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin-bottom: 26px; }
+    .bet-pillar-card {
+      background: #FFF; border: 1px solid var(--line-light); border-radius: 22px; padding: 26px;
+      box-shadow: var(--shadow-card); display: flex; flex-direction: column;
+      transition: transform 0.3s var(--ease), border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+    .bet-pillar-card:hover { transform: translateY(-4px); border-color: var(--brass); box-shadow: 0 24px 50px rgba(22, 26, 24, 0.09); }
+    .bet-pillar-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; gap: 8px; }
+    .bet-num {
+      font-family: 'JetBrains Mono', monospace; font-size: 0.73rem; font-weight: 600;
+      padding: 4px 11px; border-radius: 999px; background: var(--obsidian); color: var(--brass);
+    }
+    .bet-scope { font-family: 'JetBrains Mono', monospace; font-size: 0.71rem; color: var(--copper); text-transform: uppercase; letter-spacing: 0.06em; }
+    .bet-pillar-card h3 { margin: 0 0 8px; font-family: 'Fraunces', serif; font-size: 1.36rem; line-height: 1.2; color: var(--ink); }
+    .bet-pillar-card p { margin: 0 0 14px; font-size: 0.91rem; color: var(--ink-muted); flex: 1; }
+    .bet-deliverables {
+      padding: 12px 14px; border-radius: 12px; background: var(--ivory); border-left: 3px solid var(--copper);
+      font-size: 0.83rem; color: var(--ink);
+    }
+    .bet-deliverables strong { display: block; font-family: 'JetBrains Mono', monospace; font-size: 0.69rem; color: var(--copper); text-transform: uppercase; margin-bottom: 4px; }
+
+    .workflow-strip {
+      background: linear-gradient(145deg, var(--obsidian) 0%, #141B18 100%);
+      color: var(--light-ink); border-radius: 22px; padding: 26px 28px;
+      border: 1px solid rgba(201, 164, 108, 0.35);
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px;
+      box-shadow: 0 22px 50px rgba(11, 14, 13, 0.16);
+    }
+    .wf-step { position: relative; padding-right: 12px; border-right: 1px solid rgba(201, 164, 108, 0.14); }
+    .wf-step:last-child { border-right: 0; padding-right: 0; }
+    .wf-step small { display: block; font-family: 'JetBrains Mono', monospace; font-size: 0.69rem; color: var(--brass); margin-bottom: 4px; }
+    .wf-step strong { display: block; font-family: 'Fraunces', serif; font-size: 1.08rem; margin-bottom: 5px; color: var(--light-ink); }
+    .wf-step span { font-size: 0.82rem; color: var(--light-muted); line-height: 1.48; display: block; }
+
+    .filigree-sep {
+      display: flex; align-items: center; justify-content: center; gap: 16px;
+      margin: 56px 0; color: var(--brass);
+    }
+    .filigree-sep::before, .filigree-sep::after {
+      content: ''; height: 1px; flex: 1;
+      background: linear-gradient(90deg, transparent, rgba(201, 164, 108, 0.55), transparent);
+    }
+
+    /* CHAPITRE 03 : PROGRESSION DES STAGES & PROJETS */
+    .progression-arc {
+      display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px;
+      margin-bottom: 26px; padding: 14px; border-radius: 18px;
+      background: var(--ivory-2); border: 1px solid var(--line-light);
+    }
+    .arc-step {
+      position: relative; padding: 10px 12px; border-radius: 12px; background: #FFF;
+      border: 1px solid var(--line-light);
+    }
+    .arc-step small {
+      display: block; font-family: 'JetBrains Mono', monospace; font-size: 0.66rem;
+      color: var(--copper); font-weight: 600; text-transform: uppercase;
+    }
+    .arc-step strong { display: block; font-size: 0.83rem; color: var(--ink); line-height: 1.3; margin-top: 2px; }
+
+    .pill-group {
+      display: inline-flex; flex-wrap: wrap; gap: 6px; padding: 5px;
+      border-radius: 999px; background: var(--ivory-2); border: 1px solid var(--line-light);
+    }
+    .filter-pill {
+      padding: 7px 15px; border-radius: 999px; border: 0; background: transparent;
+      color: var(--ink-muted); font-size: 0.82rem; font-weight: 600; cursor: pointer;
+      transition: all 0.25s var(--ease);
+    }
+    .filter-pill:hover { color: var(--ink); }
+    .filter-pill.active {
+      background: var(--obsidian); color: var(--brass); box-shadow: 0 6px 16px rgba(11, 14, 13, 0.18);
+    }
+
+    .bento-grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 22px; }
+    .bento-card {
+      grid-column: span 6; display: flex; flex-direction: column;
+      background: #FFF; border: 1px solid var(--line-light); border-radius: 22px; overflow: hidden;
+      box-shadow: var(--shadow-card);
+      transition: transform 0.35s var(--ease), box-shadow 0.35s ease, border-color 0.3s ease;
+    }
+    .bento-card.featured {
+      grid-column: span 12; display: grid; grid-template-columns: 0.96fr 1.04fr;
+    }
+    .bento-card:hover { transform: translateY(-4px); box-shadow: 0 24px 52px rgba(22, 26, 24, 0.10); border-color: var(--brass); }
+    .bento-card.is-hidden { display: none; }
+
+    .card-media {
+      position: relative; aspect-ratio: 16 / 9; overflow: hidden;
+      border-bottom: 1px solid var(--line-light); background: var(--obsidian-2);
+    }
+    .bento-card.featured .card-media { aspect-ratio: auto; min-height: 320px; border-bottom: 0; border-right: 1px solid var(--line-light); }
+    .card-media img { width: 100%; height: 100%; object-fit: contain; cursor: pointer; }
+
+    .art-canvas {
+      width: 100%; height: 100%; position: relative; display: flex; flex-direction: column;
+      justify-content: flex-end; padding: 20px 22px; overflow: hidden;
+      background: radial-gradient(circle at 85% 20%, rgba(201, 164, 108, 0.16), transparent 56%),
+                  linear-gradient(155deg, #16231D 0%, #0D1210 100%);
+      color: var(--light-ink);
+    }
+    .art-canvas.warm {
+      background: radial-gradient(circle at 85% 20%, rgba(196, 99, 63, 0.22), transparent 56%),
+                  linear-gradient(155deg, #1E1814 0%, #0E1110 100%);
+    }
+    .art-canvas svg.art-svg {
+      position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0.85; pointer-events: none;
+      transition: transform 0.6s var(--ease);
+    }
+    .bento-card:hover .art-canvas svg.art-svg { transform: scale(1.025); }
+    .art-caption {
+      position: relative; z-index: 2;
+      background: linear-gradient(180deg, transparent, rgba(11, 14, 13, 0.78));
+      margin: -14px -22px -20px; padding: 22px 22px 18px;
+    }
+    .art-caption small {
+      display: block; font-family: 'JetBrains Mono', monospace; font-size: 0.67rem;
+      letter-spacing: 0.11em; color: var(--brass); text-transform: uppercase;
+    }
+    .art-caption strong { font-family: 'Fraunces', serif; font-size: 1.04rem; font-weight: 500; color: var(--ivory); }
+
+    .card-badge {
+      position: absolute; top: 12px; left: 12px; z-index: 3; padding: 4px 11px;
+      border-radius: 999px; background: rgba(11, 14, 13, 0.88); color: var(--brass);
+      border: 1px solid rgba(201, 164, 108, 0.42);
+      font-family: 'JetBrains Mono', monospace; font-size: 0.69rem;
+    }
+    .card-photo-role {
+      position: absolute; bottom: 10px; left: 12px; z-index: 3; padding: 4px 10px;
+      border-radius: 8px; background: rgba(11, 14, 13, 0.84); color: var(--ivory);
+      font-family: 'JetBrains Mono', monospace; font-size: 0.67rem; border: 1px solid rgba(255,255,255,0.14);
+    }
+    .card-counter {
+      position: absolute; top: 12px; right: 12px; z-index: 3; padding: 4px 9px;
+      border-radius: 8px; background: rgba(11, 14, 13, 0.82); color: #fff;
+      font-family: 'JetBrains Mono', monospace; font-size: 0.7rem;
+    }
+    .card-arrow {
+      position: absolute; top: 50%; transform: translateY(-50%); z-index: 3;
+      width: 32px; height: 32px; border-radius: 50%; border: 0;
+      background: rgba(255,255,255,0.92); color: var(--ink); font-weight: 700; cursor: pointer;
+    }
+    .card-arrow.prev { left: 10px; } .card-arrow.next { right: 10px; }
+    .card-zoom {
+      position: absolute; bottom: 10px; right: 10px; z-index: 3; padding: 5px 10px;
+      border-radius: 8px; border: 0; background: rgba(255,255,255,0.92); color: var(--ink);
+      font-size: 0.73rem; font-weight: 700; cursor: pointer;
+    }
+
+    .card-body { padding: 24px; display: flex; flex-direction: column; flex: 1; }
+    .card-meta { font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: var(--copper); margin-bottom: 6px; }
+    .card-body h3 { margin: 0 0 8px; font-family: 'Fraunces', serif; font-size: 1.3rem; line-height: 1.22; color: var(--ink); }
+    .card-body p { margin: 0 0 14px; font-size: 0.9rem; color: var(--ink-muted); flex: 1; }
+    .card-proof {
+      padding: 9px 12px; border-radius: 10px; background: var(--ivory);
+      border-left: 3px solid var(--brass); font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem; color: var(--ink); margin-bottom: 14px;
+    }
+    .tag-row { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }
+    .tag-row span {
+      padding: 3px 10px; border-radius: 999px; background: var(--ivory);
+      border: 1px solid var(--line-light); font-size: 0.73rem; font-weight: 600; color: var(--cypress);
+    }
+    .dossier-trigger {
+      align-self: flex-start; background: none; border: 0; padding: 0;
+      font-weight: 700; font-size: 0.88rem; color: var(--copper); cursor: pointer;
+      display: inline-flex; align-items: center; gap: 6px; transition: gap 0.2s ease, color 0.2s ease;
+    }
+    .dossier-trigger:hover { gap: 11px; color: var(--ink); }
+
+    /* CHAPITRE 04 : BOÎTE À OUTILS, NORMES & LANGUES */
+    .dark-band {
+      background:
+        radial-gradient(circle at 18% 20%, rgba(36, 71, 59, 0.34), transparent 46%),
+        radial-gradient(circle at 85% 80%, rgba(196, 99, 63, 0.16), transparent 46%),
+        var(--obsidian-2);
+      color: var(--light-ink); padding: 86px 0; border-block: 1px solid var(--line-dark);
+    }
+    .dark-band h2 { margin: 0; font-family: 'Fraunces', serif; font-size: clamp(2rem, 3.6vw, 2.95rem); font-weight: 600; line-height: 1.06; }
+    .dark-band h2 em { font-style: italic; color: var(--brass); font-weight: 400; }
+    .toolkit-grid {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin-top: 28px;
+    }
+    .toolkit-card {
+      padding: 24px; border-radius: 20px;
+      background: rgba(255, 255, 255, 0.035);
+      border: 1px solid rgba(201, 164, 108, 0.22);
+      display: flex; flex-direction: column; gap: 14px;
+      transition: border-color 0.25s ease, transform 0.25s var(--ease);
+    }
+    .toolkit-card:hover { border-color: var(--brass); transform: translateY(-3px); }
+    .toolkit-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+    .toolkit-head h3 { margin: 0; font-family: 'Fraunces', serif; font-size: 1.24rem; color: var(--light-ink); }
+    .toolkit-head span {
+      font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; color: var(--brass);
+      padding: 3px 10px; border-radius: 999px; border: 1px solid rgba(201, 164, 108, 0.32); white-space: nowrap;
+    }
+    .toolkit-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tool-chip {
+      padding: 6px 12px; border-radius: 10px;
+      background: rgba(201, 164, 108, 0.10); border: 1px solid rgba(201, 164, 108, 0.24);
+      font-family: 'JetBrains Mono', monospace; font-size: 0.76rem; color: var(--ivory);
+    }
+    .tool-chip.accent {
+      background: rgba(196, 99, 63, 0.18); border-color: rgba(196, 99, 63, 0.45); color: #F7D4C5;
+    }
+    .toolkit-note { margin: 0; font-size: 0.87rem; color: var(--light-muted); line-height: 1.55; }
+
+    /* CHAPITRE 05 : CARTE PARCOURS ACADÉMIQUE */
+    .career-map-card {
+      background:
+        radial-gradient(circle at 86% 14%, rgba(201, 164, 108, 0.14), transparent 44%),
+        radial-gradient(circle at 10% 88%, rgba(36, 71, 59, 0.35), transparent 48%),
+        var(--obsidian);
+      color: var(--light-ink); border-radius: 26px; border: 1px solid rgba(201, 164, 108, 0.36);
+      padding: 26px; box-shadow: 0 28px 65px rgba(11, 14, 13, 0.22); overflow: hidden;
+    }
+    .map-topbar {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px;
+      margin-bottom: 16px; padding-bottom: 14px; border-bottom: 1px solid var(--line-dark);
+    }
+    .map-coords { display: flex; align-items: center; gap: 10px; font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; letter-spacing: 0.1em; color: var(--brass); }
+    .map-controls { display: flex; flex-wrap: wrap; gap: 8px; }
+    .map-btn {
+      padding: 7px 14px; border-radius: 999px; border: 1px solid rgba(201, 164, 108, 0.35);
+      background: rgba(255, 255, 255, 0.04); color: var(--light-ink);
+      font-family: 'JetBrains Mono', monospace; font-size: 0.73rem; font-weight: 600; cursor: pointer;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+    .map-btn:hover { border-color: var(--brass); background: rgba(201, 164, 108, 0.14); }
+    .map-btn.primary { background: linear-gradient(135deg, var(--brass-bright), #B18448); color: var(--obsidian); border-color: transparent; }
+
+    .map-canvas-wrap {
+      border-radius: 18px;
+      background:
+        repeating-linear-gradient(0deg, rgba(201, 164, 108, 0.05) 0 1px, transparent 1px 44px),
+        repeating-linear-gradient(90deg, rgba(201, 164, 108, 0.05) 0 1px, transparent 1px 44px),
+        rgba(255, 255, 255, 0.02);
+      border: 1px solid rgba(201, 164, 108, 0.18); padding: 12px 10px 6px;
+    }
+    .career-svg { width: 100%; height: auto; display: block; overflow: visible; }
+    .route-base { fill: none; stroke: rgba(242, 236, 225, 0.16); stroke-width: 3; stroke-dasharray: 6 7; }
+    .route-progress { fill: none; stroke: url(#routeGrad); stroke-width: 3.5; stroke-linecap: round; filter: drop-shadow(0 0 8px rgba(201, 164, 108, 0.45)); }
+    .wp-group { cursor: pointer; }
+    .wp-halo {
+      fill: rgba(201, 164, 108, 0.12); stroke: rgba(201, 164, 108, 0.4); stroke-width: 1;
+      transform-box: fill-box; transform-origin: center; transition: transform 0.3s var(--ease), fill 0.3s ease, stroke 0.3s ease;
+    }
+    .wp-core { fill: var(--obsidian-2); stroke: var(--light-muted); stroke-width: 2.5; transition: all 0.3s var(--ease); }
+    .wp-num { font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 700; fill: var(--light-muted); text-anchor: middle; dominant-baseline: central; pointer-events: none; }
+    .wp-title { font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 600; fill: var(--light-muted); text-anchor: middle; }
+    .wp-year { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 11px; fill: rgba(242, 236, 225, 0.56); text-anchor: middle; }
+    .wp-group.reached .wp-core { fill: var(--cypress); stroke: var(--brass); }
+    .wp-group.reached .wp-num { fill: var(--brass); }
+    .wp-group.reached .wp-title { fill: var(--light-ink); }
+    .wp-group.active .wp-halo { transform: scale(1.3); fill: rgba(196, 99, 63, 0.24); stroke: var(--copper); }
+    .wp-group.active .wp-core { fill: var(--copper); stroke: var(--ivory); }
+    .wp-group.active .wp-num { fill: #FFF; }
+    .wp-group.active .wp-title { fill: var(--brass); }
+    .traveler-pulse {
+      fill: rgba(201, 164, 108, 0.38); transform-box: fill-box; transform-origin: center;
+      animation: pulseScale 1.6s ease-in-out infinite;
+    }
+    .traveler-dot { fill: var(--brass); stroke: var(--obsidian); stroke-width: 2.5; }
+
+    .stage-pills { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; margin-top: 16px; }
+    .stage-pill {
+      text-align: left; padding: 10px 12px; border-radius: 12px;
+      background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(201, 164, 108, 0.18);
+      color: var(--light-muted); cursor: pointer; transition: all 0.2s ease;
+    }
+    .stage-pill.active { background: rgba(201, 164, 108, 0.14); border-color: var(--brass); color: var(--light-ink); }
+    .stage-pill small { display: block; font-family: 'JetBrains Mono', monospace; font-size: 0.67rem; color: var(--copper); }
+    .stage-pill.active small { color: var(--brass); }
+    .stage-pill strong { display: block; font-size: 0.8rem; line-height: 1.25; }
+
+    .waypoint-detail {
+      margin-top: 16px; padding: 20px 22px; border-radius: 18px;
+      background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(201, 164, 108, 0.26);
+      display: grid; grid-template-columns: 1.35fr 0.65fr; gap: 22px; align-items: center;
+      animation: fadeSlide 0.3s var(--ease);
+    }
+    .waypoint-detail h3 { margin: 4px 0 6px; font-family: 'Fraunces', serif; font-size: 1.4rem; color: var(--light-ink); line-height: 1.2; }
+    .waypoint-detail p { margin: 0; font-size: 0.91rem; color: var(--light-muted); }
+    .waypoint-badges { display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; }
+    .waypoint-badges span {
+      padding: 5px 11px; border-radius: 999px; background: rgba(201, 164, 108, 0.1);
+      border: 1px solid rgba(201, 164, 108, 0.28); font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem; color: var(--brass);
+    }
+
+    .ledger-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 32px; }
+    .ledger-col {
+      background: #FFF; border: 1px solid var(--line-light); border-radius: 22px; padding: 26px;
+      box-shadow: var(--shadow-card);
+    }
+    .ledger-col h3 {
+      margin: 0 0 18px; font-family: 'Fraunces', serif; font-size: 1.38rem;
+      display: flex; align-items: center; justify-content: space-between;
+      padding-bottom: 12px; border-bottom: 1px solid var(--line-light);
+    }
+    .ledger-col h3 span { font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: var(--copper); }
+    .cred-list { display: grid; gap: 10px; }
+    .cred-row {
+      display: flex; justify-content: space-between; align-items: center; gap: 10px;
+      padding: 11px 14px; border-radius: 12px; background: var(--ivory); border: 1px solid var(--line-light); font-size: 0.88rem;
+    }
+    .cred-row span { font-family: 'JetBrains Mono', monospace; font-size: 0.73rem; color: var(--copper); white-space: nowrap; }
+    .asso-strip { padding: 18px 20px; border-radius: 16px; background: linear-gradient(135deg, #F6EFE2, #EFE5D3); border-left: 3px solid var(--copper); }
+    .asso-strip ul { margin: 0; padding-left: 18px; font-size: 0.89rem; color: var(--ink-muted); }
+    .asso-strip li + li { margin-top: 9px; }
+
+    /* CHAPITRE 06 : CONTACT & RÉCEPTION D'OFFRES */
+    .contact-band {
+      position: relative; padding: 86px 0 76px;
+      background: radial-gradient(circle at 88% 15%, rgba(201, 164, 108, 0.14), transparent 42%), var(--obsidian);
+      border-top: 1px solid var(--line-dark);
+    }
+    .contact-grid { display: grid; grid-template-columns: 0.95fr 1.05fr; gap: 44px; align-items: start; }
+    .contact-band h2 { margin: 0 0 12px; font-family: 'Fraunces', serif; font-size: clamp(2.1rem, 3.8vw, 3.2rem); line-height: 1.04; }
+    .contact-band h2 em { color: var(--brass); font-style: italic; font-weight: 400; }
+    .contact-cards { margin-top: 24px; display: grid; gap: 10px; }
+    .c-row {
+      display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;
+      padding: 12px 16px; border-radius: 14px; background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--line-dark); font-size: 0.9rem;
+    }
+    .c-row span:first-child { font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; color: var(--brass); }
+    .copy-pill {
+      margin-left: 8px; padding: 3px 10px; border-radius: 999px; border: 1px solid var(--brass);
+      background: transparent; color: var(--brass); font-size: 0.72rem; cursor: pointer;
+    }
+    .copy-pill:hover { background: var(--brass); color: var(--obsidian); }
+
+    .studio-form {
+      background: var(--ivory); color: var(--ink); padding: 30px; border-radius: 24px;
+      border: 1px solid var(--brass); box-shadow: 0 28px 60px rgba(0, 0, 0, 0.42);
+    }
+    .studio-form h3 { margin: 0 0 4px; font-family: 'Fraunces', serif; font-size: 1.5rem; }
+    .studio-form .form-sub { margin: 0 0 16px; font-size: 0.84rem; color: var(--ink-muted); }
+    .form-row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .f-group { margin-bottom: 13px; }
+    .f-group label { display: block; font-size: 0.8rem; font-weight: 700; margin-bottom: 5px; color: var(--ink); }
+    .f-group input, .f-group select, .f-group textarea {
+      width: 100%; padding: 11px 14px; border-radius: 10px;
+      border: 1px solid var(--line-light); background: #FFF; font: inherit; font-size: 0.92rem; color: var(--ink);
+    }
+    .form-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .form-actions .btn-brass { flex: 1 1 200px; justify-content: center; }
+    .form-alt-links {
+      margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line-light);
+      display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between;
+      font-size: 0.79rem; color: var(--ink-muted);
+    }
+    .alt-link-btn {
+      background: none; border: 0; padding: 0; color: var(--copper); font-weight: 700;
+      font-size: 0.8rem; cursor: pointer; text-decoration: underline;
+    }
+
+    .footer { padding: 22px 0; background: #070908; border-top: 1px solid var(--line-dark); color: var(--light-muted); font-size: 0.82rem; }
+    .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+
+    /* Modale dynamique enrichie, Lightbox, Toast */
+    .modal-backdrop, .lightbox {
+      position: fixed; inset: 0; z-index: 120; background: rgba(7, 9, 8, 0.88);
+      backdrop-filter: blur(8px); display: none; align-items: center; justify-content: center; padding: 20px;
+    }
+    .modal-backdrop.open, .lightbox.open { display: flex; }
+    .modal-sheet {
+      position: relative; width: min(840px, 100%); max-height: 90vh; overflow-y: auto;
+      background: var(--ivory); color: var(--ink); border-radius: 24px; border: 1px solid var(--brass); padding: 32px;
+      box-shadow: 0 32px 80px rgba(0, 0, 0, 0.55); animation: fadeSlide 0.25s var(--ease);
+    }
+    .close-circle {
+      position: absolute; top: 16px; right: 16px; width: 38px; height: 38px; border-radius: 50%;
+      border: 1px solid var(--line-light); background: #fff; color: var(--ink); font-size: 1.35rem; cursor: pointer;
+    }
+    .close-circle:hover { background: var(--obsidian); color: var(--brass); }
+    .modal-sheet h2 { margin: 8px 0 6px; font-family: 'Fraunces', serif; font-size: 1.66rem; line-height: 1.18; padding-right: 36px; }
+    .modal-kpis {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px;
+      margin: 14px 0 16px;
+    }
+    .modal-kpi {
+      background: var(--obsidian-2); color: var(--light-ink); border: 1px solid rgba(201, 164, 108, 0.35);
+      border-radius: 12px; padding: 10px 13px;
+    }
+    .modal-kpi strong { display: block; font-family: 'Fraunces', serif; font-size: 1.02rem; color: var(--brass); line-height: 1.2; }
+    .modal-kpi span { display: block; margin-top: 3px; font-family: 'JetBrains Mono', monospace; font-size: 0.67rem; color: var(--light-muted); }
+
+    .modal-grid { display: grid; gap: 12px; margin-top: 8px; }
+    .modal-block {
+      background: #FFF; border: 1px solid var(--line-light); border-radius: 14px; padding: 15px 18px;
+    }
+    .modal-block.accent { background: var(--paper); border-left: 3px solid var(--copper); }
+    .modal-block h4 {
+      margin: 0 0 7px; font-family: 'JetBrains Mono', monospace; font-size: 0.74rem;
+      text-transform: uppercase; letter-spacing: 0.08em; color: var(--copper);
+    }
+    .modal-block p, .modal-block ul { margin: 0; font-size: 0.91rem; color: var(--ink-muted); line-height: 1.6; }
+    .modal-block ul { padding-left: 18px; }
+    .modal-block li + li { margin-top: 5px; }
+    .modal-thumbs { display: grid; grid-template-columns: repeat(auto-fill, minmax(135px, 1fr)); gap: 10px; margin-top: 12px; }
+    .modal-thumb { border: 2px solid var(--line-light); border-radius: 10px; overflow: hidden; aspect-ratio: 16/10; cursor: pointer; padding: 0; background: var(--obsidian-2); }
+    .modal-thumb img { width: 100%; height: 100%; object-fit: contain; }
+    .modal-footer-nav {
+      margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--line-light);
+      display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap;
+    }
+    .modal-nav-btn {
+      padding: 8px 15px; border-radius: 999px; border: 1px solid var(--line-light);
+      background: #FFF; color: var(--ink); font-family: 'JetBrains Mono', monospace;
+      font-size: 0.75rem; font-weight: 600; cursor: pointer; transition: all 0.2s ease;
+    }
+    .modal-nav-btn:hover { border-color: var(--brass); background: var(--obsidian); color: var(--brass); }
+
+    .lb-stage { position: relative; max-width: min(1040px, 94vw); text-align: center; }
+    .lb-stage img { max-height: 70vh; max-width: 86vw; border-radius: 12px; margin-inline: auto; }
+    .lb-btn {
+      position: absolute; top: 50%; transform: translateY(-50%); width: 42px; height: 42px;
+      border-radius: 50%; border: 0; background: rgba(255,255,255,0.92); color: var(--ink); font-size: 1.4rem; cursor: pointer;
+    }
+    .lb-prev { left: 10px; } .lb-next { right: 10px; }
+    .lb-cap { color: var(--light-ink); margin: 12px 0 8px; font-size: 0.9rem; }
+    .lb-thumbs { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+    .lb-thumb { width: 64px; height: 42px; border-radius: 6px; overflow: hidden; border: 2px solid transparent; padding: 0; cursor: pointer; opacity: 0.65; background: var(--obsidian-2); }
+    .lb-thumb.active, .lb-thumb:hover { border-color: var(--brass); opacity: 1; }
+    .lb-thumb img { width: 100%; height: 100%; object-fit: contain; }
+
+    .toast {
+      position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%) translateY(18px);
+      background: var(--obsidian-2); border: 1px solid var(--brass); color: var(--brass);
+      padding: 10px 20px; border-radius: 999px; font-size: 0.84rem; font-weight: 600;
+      opacity: 0; pointer-events: none; z-index: 160; transition: all 0.25s var(--ease);
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    .reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.6s var(--ease), transform 0.6s var(--ease); }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+      html { scroll-behavior: auto; }
+      .cursor-aura { display: none !important; }
+    }
+
+    @media print {
+      .floating-nav-wrap, .chapter-rail, .cursor-aura, .marquee-wrap, .astrolabe, .map-controls, .studio-form, .copy-pill, .skip-link { display: none !important; }
+      body, .hero, .dark-band, .contact-band, .career-map-card, .workflow-strip { background: #fff !important; color: #111 !important; }
+      .reveal { opacity: 1 !important; transform: none !important; }
+      * { box-shadow: none !important; }
+    }
+
+    @media (min-width: 981px) { .stage-pills { display: none; } }
+    @media (max-width: 980px) {
+      .hero-grid, .bet-pillars-grid, .toolkit-grid, .ledger-grid, .contact-grid, .waypoint-detail, .bento-card.featured { grid-template-columns: 1fr; }
+      .hero-pro-band { grid-column: auto; }
+      .progression-arc { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .bento-card.featured .card-media { border-right: 0; border-bottom: 1px solid var(--line-light); aspect-ratio: 16 / 9; min-height: 0; }
+      .workflow-strip { grid-template-columns: repeat(2, 1fr); }
+      .wf-step { border-right: 0; padding-right: 0; border-bottom: 1px solid rgba(201, 164, 108, 0.14); padding-bottom: 14px; }
+      .wf-step:nth-last-child(-n+2) { border-bottom: 0; padding-bottom: 0; }
+      .waypoint-badges { justify-content: flex-start; }
+      .arch-ornament { width: min(260px, 100%); }
+      .stage-pills { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .chapter-rail { display: none; }
+    }
+    @media (max-width: 900px) {
+      .floating-nav { justify-content: space-between; width: 92vw; padding: 9px 14px; }
+      .nav-toggle { display: inline-block; }
+      .nav-links {
+        position: absolute; top: 60px; left: 0; right: 0; flex-direction: column;
+        background: var(--obsidian-2); border: 1px solid var(--line-dark); border-radius: 18px; padding: 14px; display: none;
+      }
+      .nav-links.open { display: flex; }
+      .nav-links a { width: 100%; text-align: center; }
+    }
+    @media (max-width: 720px) {
+      .ivory-band, .paper-band, .dark-band, .contact-band { padding: 62px 0; }
+      .workflow-strip, .form-row-2 { grid-template-columns: 1fr; }
+      .wf-step:nth-last-child(2) { border-bottom: 1px solid rgba(201, 164, 108, 0.14); padding-bottom: 14px; }
+      .bento-card, .bento-card.featured { grid-column: span 12; }
+      .hero-pro-band { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 12px; }
+      .pro-item:nth-child(3) { border-left: 0; }
+      .pro-item:nth-child(n+3) { padding-top: 12px; border-top: 1px solid var(--line-dark); }
+      .progression-arc { grid-template-columns: 1fr; }
+      .map-canvas-wrap { display: none; }
+      .stage-pills { grid-template-columns: 1fr; border-left: 2px solid var(--brass); padding-left: 12px; }
+      .career-map-card { padding: 18px; }
+      .studio-form, .modal-sheet { padding: 22px; }
+      .modal-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .footer-inner { flex-direction: column; text-align: center; }
+    }
+    @media (max-width: 520px) {
+      .nav-cta { display: none; }
+      .nav-links a.nav-cta-mobile {
+        display: block; margin-top: 6px;
+        background: linear-gradient(135deg, var(--brass-bright), #B18448);
+        color: var(--obsidian); font-weight: 700;
+      }
+      .hero-pro-band, .modal-kpis { grid-template-columns: 1fr; }
+      .pro-item + .pro-item { border-left: 0; border-top: 1px solid var(--line-dark); padding-top: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#ch1">Aller au contenu principal</a>
+  <div class="cursor-aura" id="cursorAura" aria-hidden="true"></div>
+
+  <header class="floating-nav-wrap">
+    <div class="floating-nav" id="floatingNav">
+      <a href="#ch1" class="brand"><span class="brand-seal">YA</span><span>Youssef AZIZ</span></a>
+      <button type="button" class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">Menu ▾</button>
+      <nav class="nav-links" id="navLinks" aria-label="Navigation principale">
+        <a href="#ch1" class="active">Profil</a>
+        <a href="#ch2">Expertises</a>
+        <a href="#ch3">Missions &amp; Stages</a>
+        <a href="#ch4">Outils &amp; Langues</a>
+        <a href="#ch5">Parcours</a>
+        <a href="#ch6" class="nav-cta-mobile">Recruter / Envoyer une offre</a>
+      </nav>
+      <a href="#ch6" class="nav-cta">Recruter / Échanger</a>
+      <div class="nav-progress"><div class="nav-progress-bar" id="navProgress"></div></div>
+    </div>
+  </header>
+
+  <aside class="chapter-rail" aria-label="Navigation rapide par chapitres">
+    <a href="#ch1" class="rail-dot active" data-label="01 • Profil"></a>
+    <a href="#ch2" class="rail-dot" data-label="02 • Expertises"></a>
+    <a href="#ch3" class="rail-dot" data-label="03 • Missions &amp; Stages"></a>
+    <a href="#ch4" class="rail-dot" data-label="04 • Outils &amp; Langues"></a>
+    <a href="#ch5" class="rail-dot" data-label="05 • Parcours IAV"></a>
+    <a href="#ch6" class="rail-dot" data-label="06 • Contact"></a>
+  </aside>
+
+  <main>
+    <!-- CHAPITRE 01 : PROFIL STRUCTURÉ -->
+    <section class="hero" id="ch1">
+      <svg class="astrolabe" viewBox="0 0 800 800" fill="none" aria-hidden="true">
+        <g class="ring-1">
+          <circle cx="400" cy="400" r="350" stroke="#C9A46C" stroke-width="1" stroke-dasharray="6 10"/>
+          <circle cx="400" cy="400" r="290" stroke="#C9A46C" stroke-width="0.8"/>
+          <path d="M400 30V770M30 400H770" stroke="#C9A46C" stroke-width="0.6" stroke-dasharray="3 8"/>
+        </g>
+        <g class="ring-2">
+          <circle cx="400" cy="400" r="220" stroke="#C4633F" stroke-width="1" stroke-dasharray="14 6"/>
+          <polygon points="400,150 420,380 650,400 420,420 400,650 380,420 150,400 380,380" stroke="#C9A46C" stroke-width="0.9"/>
+        </g>
+      </svg>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="chapter-tag reveal visible">
+            <span class="pulse"></span>
+            <span>Disponible immédiatement • BET, Conseil &amp; Secteur Privé</span>
+          </div>
+
+          <h1 class="reveal visible">Youssef <em>AZIZ</em></h1>
+          <p class="hero-role reveal visible">
+            <strong>Ingénieur d'État en Agronomie</strong> — IAV Hassan II • Rabat
+          </p>
+
+          <p class="hero-lead reveal visible">
+            À l'interface du terrain, de l'environnement et de la donnée, je mets les diagnostics agronomiques et biophysiques, l'ingénierie de projets et la modélisation SIG &amp; statistique au service des équipes en bureaux d'études et entreprises privées.
+          </p>
+
+          <div class="hero-cta-row reveal visible">
+            <a href="#ch2" class="btn-luxury btn-brass">Explorer mes expertises →</a>
+            <a href="cv-youssef-aziz.pdf" class="btn-luxury btn-copper-outline" target="_blank" rel="noopener noreferrer">Télécharger le CV (PDF)</a>
+            <a href="#ch6" class="btn-luxury btn-subtle">Me contacter</a>
+          </div>
+        </div>
+
+        <div class="arch-wrap reveal visible">
+          <div class="arch-ornament">
+            <div class="arch-wire" aria-hidden="true"></div>
+            <div class="arch-frame">
+              <img id="heroPhoto" src="" alt="Portrait de Youssef AZIZ" hidden />
+              <div class="arch-crest" id="heroBlank">
+                <svg class="topo-bg" viewBox="0 0 300 385" fill="none" aria-hidden="true">
+                  <path d="M-20 80 C 80 40, 190 120, 320 65" stroke="#C9A46C" stroke-width="0.9"/>
+                  <path d="M-20 135 C 90 95, 200 175, 320 120" stroke="#C9A46C" stroke-width="0.7" stroke-dasharray="4 4"/>
+                  <path d="M-20 265 C 100 220, 210 295, 320 245" stroke="#C9A46C" stroke-width="0.8"/>
+                  <path d="M-20 315 C 95 275, 220 345, 320 295" stroke="#C4633F" stroke-width="0.8"/>
+                  <circle cx="150" cy="145" r="78" stroke="#C9A46C" stroke-width="0.6" stroke-dasharray="2 5"/>
+                  <circle cx="150" cy="145" r="108" stroke="#24473B" stroke-width="0.8"/>
+                </svg>
+                <div class="crest-seal">YA</div>
+                <strong>Youssef AZIZ</strong>
+                <span>IAV Hassan II • Rabat</span>
+                <small>Ingénieur d'État en Agronomie</small>
+              </div>
+            </div>
+          </div>
+          <div class="arch-meta-badge">Rabat, Maroc • Permis B • Mobile</div>
+        </div>
+
+        <!-- BANDE SOUS LE PROFIL : UNIQUEMENT LES TITRES PROFESSIONNELS (SANS DESCRIPTIONS) -->
+        <div class="hero-pro-band reveal visible" aria-label="Domaines professionnels clés">
+          <div class="pro-item"><strong>Agronomie &amp; RNE</strong></div>
+          <div class="pro-item"><strong>Environnement &amp; EIES</strong></div>
+          <div class="pro-item"><strong>Projets &amp; Marchés</strong></div>
+          <div class="pro-item"><strong>SIG &amp; Data Science</strong></div>
+        </div>
+      </div>
+
+      <div class="marquee-wrap" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Ingénierie Agronomique</span><span>✦</span>
+          <span>EIE &amp; EIES (Lois 12-03 &amp; 49-17)</span><span>✦</span>
+          <span>Montage &amp; Suivi-Évaluation (MEL)</span><span>✦</span>
+          <span>Appels d'Offres &amp; Marchés Publics</span><span>✦</span>
+          <span>QGIS • ArcGIS Pro • Google Earth Engine</span><span>✦</span>
+          <span>Data Science (R &amp; Python)</span><span>✦</span>
+          <span>Ingénierie Agronomique</span><span>✦</span>
+          <span>EIE &amp; EIES (Lois 12-03 &amp; 49-17)</span><span>✦</span>
+          <span>Montage &amp; Suivi-Évaluation (MEL)</span><span>✦</span>
+          <span>Appels d'Offres &amp; Marchés Publics</span><span>✦</span>
+          <span>QGIS • ArcGIS Pro • Google Earth Engine</span><span>✦</span>
+          <span>Data Science (R &amp; Python)</span><span>✦</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPITRE 02 : OFFRE BET & SECTEUR PRIVÉ -->
+    <section class="ivory-band" id="ch2">
+      <div class="container">
+        <div class="editorial-head reveal">
+          <div>
+            <div class="eyebrow">02 — Domaines d'expertise • BET, Conseil &amp; Secteur Privé</div>
+            <h2>4 pôles de <em>compétences opérationnelles</em></h2>
+            <p class="head-sub">
+              Un profil hybride capable de structurer une offre technique compétitive, de conduire les diagnostics biophysiques et socio-économiques de terrain, et de produire des livrables conformes aux standards nationaux et aux exigences des bailleurs internationaux.
+            </p>
+          </div>
+          <a href="#ch3" class="btn-luxury btn-brass">Voir mes missions &amp; projets →</a>
+        </div>
+
+        <div class="bet-pillars-grid">
+          <article class="bet-pillar-card spotlight-card reveal">
+            <div class="bet-pillar-top">
+              <span class="bet-num">PÔLE 01</span>
+              <span class="bet-scope">Cœur d'ingénierie agronomique</span>
+            </div>
+            <h3>Agronomie Polyvalente, Pédologie &amp; Ressources Naturelles</h3>
+            <p>
+              Maîtrise transversale des agrosystèmes, peuplements forestiers et parcours pastoraux : conduite culturale intensive sous abris-serres, pilotage de la micro-irrigation et fertigation (CE/pH, bilan minéral), fertilité des sols, aménagement sylvopastoral, reboisement et adaptation climatique (appuyée par l'expertise écophysiologique du PFE).
+            </p>
+            <div class="bet-deliverables">
+              <strong>Livrables &amp; Interventions</strong>
+              Diagnostics agraires et pédologiques, plans de fertigation et protection intégrée (IPM), inventaires phytoécologiques &amp; dendrométriques, capacité de charge pastorale, schémas de reboisement.
+            </div>
+          </article>
+
+          <article class="bet-pillar-card spotlight-card reveal">
+            <div class="bet-pillar-top">
+              <span class="bet-num">PÔLE 02</span>
+              <span class="bet-scope">Réglementaire, ERC &amp; ESG</span>
+            </div>
+            <h3>EIE / EIES, Audits &amp; Études Stratégiques</h3>
+            <p>
+              Élaboration des évaluations environnementales et sociales : caractérisation de l'état de référence (milieux physique, biologique et humain), matrices d'identification et de cotation des impacts, séquence Éviter-Réduire-Compenser (ERC), Plan de Gestion Environnementale et Sociale (PGES) selon la <strong>Loi 12-03</strong>, la <strong>Loi 49-17</strong> (EES, Notice d'impact, Audit) et les critères ESG.
+            </p>
+            <div class="bet-deliverables">
+              <strong>Livrables &amp; Interventions</strong>
+              États initiaux biodiversité &amp; socio-économie, matrices d'impacts, PGES &amp; plans de surveillance, études de vulnérabilité climatique, appui aux schémas directeurs et conformité ESG.
+            </div>
+          </article>
+
+          <article class="bet-pillar-card spotlight-card reveal">
+            <div class="bet-pillar-top">
+              <span class="bet-num">PÔLE 03</span>
+              <span class="bet-scope">Pilotage, Impact &amp; Data</span>
+            </div>
+            <h3>Montage, Gestion de Projets &amp; Suivi-Évaluation (MEL)</h3>
+            <p>
+              Ingénierie et pilotage de projets agricoles, territoriaux et environnementaux : Théorie du Changement (ToC), Matrice de Cadre Logique (MCL), définition d'indicateurs de performance (KPI SMART), protocoles d'enquêtes participatives et analyse statistique inférentielle sous <strong>R</strong> et <strong>Python</strong>.
+            </p>
+            <div class="bet-deliverables">
+              <strong>Livrables &amp; Interventions</strong>
+              Notes conceptuelles, cadres logiques, plans et matrices MEL, enquêtes ménages/exploitants, tableaux de bord KPI et rapports analytiques de capitalisation.
+            </div>
+          </article>
+
+          <article class="bet-pillar-card spotlight-card reveal">
+            <div class="bet-pillar-top">
+              <span class="bet-num">PÔLE 04</span>
+              <span class="bet-scope">Ingénierie d'Affaires BET</span>
+            </div>
+            <h3>Gestion des Appels d'Offres &amp; Marchés (Publics / Privés)</h3>
+            <p>
+              Montage méthodique des soumissions aux consultations publiques (<strong>Décret n° 2-22-431</strong>) et aux TdR bailleurs : lecture critique des CPS et Règlements de Consultation (RC), sécurisation de la conformité administrative, rédaction du mémoire technique et coordination des livrables d'exécution.
+            </p>
+            <div class="bet-deliverables">
+              <strong>Livrables &amp; Interventions</strong>
+              Décryptage CPS/RC, rédaction de notes méthodologiques &amp; mémoires techniques, chronogrammes de mobilisation des experts, appui au BPU / Détail Estimatif et suivi contractuel.
+            </div>
+          </article>
+        </div>
+
+        <div class="workflow-strip reveal" aria-label="Cycle d'intervention en bureau d'études">
+          <div class="wf-step">
+            <small>01 • AVANT-PROJET &amp; AO</small>
+            <strong>Analyse TdR / CPS &amp; Offre</strong>
+            <span>Décryptage des exigences du RC/CPS, note méthodologique scientifique, planning Gantt et structuration des plis.</span>
+          </div>
+          <div class="wf-step">
+            <small>02 • TERRAIN &amp; DIAGNOSTIC</small>
+            <strong>Collecte Multisectorielle</strong>
+            <span>Relevés phytoécologiques, sols, dendrométrie, diagnostics d'exploitation et enquêtes socio-économiques participatives.</span>
+          </div>
+          <div class="wf-step">
+            <small>03 • TRAITEMENT SIG &amp; DATA</small>
+            <strong>Géomatique &amp; Modèles</strong>
+            <span>Cartographie normée sous QGIS / ArcGIS Pro, télédétection Google Earth Engine et modélisation statistique R / Python.</span>
+          </div>
+          <div class="wf-step">
+            <small>04 • RESTITUTION &amp; MEL</small>
+            <strong>Rapports, PGES &amp; KPI</strong>
+            <span>Rédaction scientifique et institutionnelle (FR/EN/LaTeX), matrices d'impacts, PGES et recommandations opérationnelles.</span>
+          </div>
+        </div>
+
+        <div class="filigree-sep" aria-hidden="true">✦ &nbsp; ❖ &nbsp; ✦</div>
+
+        <!-- CHAPITRE 03 : STAGES, MISSIONS & PROJETS -->
+        <div id="ch3">
+          <div class="editorial-head reveal">
+            <div>
+              <div class="eyebrow">03 — Progression chronologique &amp; Preuves de terrain</div>
+              <h2>Stages, Missions &amp; <em>Projets</em></h2>
+              <p class="head-sub">
+                Une progression logique allant de la conduite d'exploitation agricole aux diagnostics territoriaux, à la télédétection et à la recherche appliquée — ouvrez chaque fiche pour consulter les protocoles, résultats et livrables.
+              </p>
+            </div>
+            <div class="pill-group" role="group" aria-label="Filtrer les expériences">
+              <button type="button" class="filter-pill active" data-filter="all" aria-pressed="true">Tout (5)</button>
+              <button type="button" class="filter-pill" data-filter="env" aria-pressed="false">Environnement, EIES &amp; SIG (4)</button>
+              <button type="button" class="filter-pill" data-filter="agro" aria-pressed="false">Agronomie &amp; Territoire (3)</button>
+            </div>
+          </div>
+
+          <!-- Fil conducteur chronologique 01 -> 05 -->
+          <div class="progression-arc reveal" aria-label="Progression chronologique des stages et projets">
+            <div class="arc-step"><small>01 • 12/2023 – 04/2024</small><strong>Stage Exploitation (Larache)</strong></div>
+            <div class="arc-step"><small>02 • 05/2025 – 06/2025</small><strong>Reconnaissance Écosystèmes (IAV)</strong></div>
+            <div class="arc-step"><small>03 • 06/2025 – 07/2025</small><strong>Stage SIG &amp; Télédétection (CIRF – ANEF)</strong></div>
+            <div class="arc-step"><small>04 • 01/2026 – 02/2026</small><strong>Projet Pastoral SIG (DPA / Rehamna)</strong></div>
+            <div class="arc-step"><small>05 • 03/2026 – 08/2026</small><strong>PFE Écophysiologie (UM6P – CAES)</strong></div>
+          </div>
+
+          <div class="bento-grid" id="bentoView">
+            <!-- CARTE 1 VEDETTE : STAGE CIRF – ANEF -->
+            <article class="bento-card featured spotlight-card reveal" data-project="suberaie" data-category="env">
+              <div class="card-media">
+                <img class="proj-img" src="" alt="" hidden />
+                <div class="art-canvas">
+                  <svg class="art-svg" viewBox="0 0 600 360" fill="none" aria-hidden="true">
+                    <path d="M-20 85 Q140 35 290 92 T620 65" stroke="#C9A46C" stroke-width="0.9" stroke-opacity="0.38"/>
+                    <path d="M-20 140 Q155 100 305 148 T620 120" stroke="#24473B" stroke-width="1.3"/>
+                    <path d="M-20 205 Q175 162 325 212 T620 185" stroke="#C9A46C" stroke-width="0.8" stroke-dasharray="4 5" stroke-opacity="0.5"/>
+                    <rect x="48" y="46" width="175" height="118" rx="6" stroke="#C9A46C" stroke-opacity="0.45" stroke-dasharray="3 4"/>
+                    <polygon points="275,92 405,68 475,148 395,212 258,176" fill="rgba(36,71,59,0.52)" stroke="#C9A46C" stroke-width="1.3"/>
+                    <polygon points="315,114 390,98 428,148 375,184 298,158" fill="rgba(196,99,63,0.22)" stroke="#C4633F" stroke-width="1" stroke-dasharray="3 3"/>
+                    <text x="54" y="64" fill="#C9A46C" font-family="JetBrains Mono" font-size="9" opacity="0.8">SENTINEL-2 L2A • RANDOM FOREST 91,7 %</text>
+                  </svg>
+                  <div class="art-caption">
+                    <small>Stage CIRF – ANEF • Rabat</small>
+                    <strong>Télédétection Sentinel-2, Random Forest &amp; inventaire floristique</strong>
+                  </div>
+                </div>
+                <span class="card-badge">03 • Stage CIRF – ANEF</span>
+                <span class="card-photo-role" hidden></span>
+                <span class="card-counter" hidden></span>
+                <button type="button" class="card-arrow prev" aria-label="Image précédente" hidden>&lsaquo;</button>
+                <button type="button" class="card-arrow next" aria-label="Image suivante" hidden>&rsaquo;</button>
+                <button type="button" class="card-zoom" hidden>🔍 Zoom</button>
+              </div>
+              <div class="card-body">
+                <div class="card-meta">06/2025 – 07/2025 (2 mois) &bull; ANEF — CIRF (Écologie, Biodiversité &amp; Érosion des Sols), Rabat</div>
+                <h3>Stage Télédétection, SIG &amp; Écologie forestière — Subéraie de Dar Es-Salam</h3>
+                <p>
+                  Évaluation du stress hydrique et de l'état sanitaire de la subéraie : composite estival <strong>Sentinel-2 L2A</strong> (10 m, EPSG:26191) sous Google Earth Engine, calcul de 5 indices spectraux (NDVI, EVI, NDWI, MSI, NDRE1), inventaire floristique in situ, classification supervisée <strong>Random Forest (91,7 % ; Kappa = 0,875)</strong> et cartographie QGIS du gradient de dégradation ouest–est.
+                </p>
+                <div class="card-proof">Performance modèle : Précision globale 91,7 % • Kappa 0,875 • Sentinel-2 (EPSG:26191)</div>
+                <div class="tag-row">
+                  <span>Google Earth Engine</span><span>Random Forest</span><span>QGIS</span><span>État initial EIES</span>
+                </div>
+                <button type="button" class="dossier-trigger open-modal" data-project="suberaie">Ouvrir la fiche technique →</button>
+              </div>
+            </article>
+
+            <!-- CARTE 2 : STAGE EN EXPLOITATION — LARACHE -->
+            <article class="bento-card spotlight-card reveal" data-project="larache" data-category="agro">
+              <div class="card-media">
+                <img class="proj-img" src="" alt="" hidden />
+                <div class="art-canvas warm">
+                  <svg class="art-svg" viewBox="0 0 500 280" fill="none" aria-hidden="true">
+                    <path d="M40 205 H460 M40 162 H460 M40 119 H460" stroke="#C9A46C" stroke-opacity="0.25" stroke-dasharray="3 5"/>
+                    <rect x="75" y="138" width="24" height="67" rx="3" fill="rgba(201,164,108,0.22)" stroke="#C9A46C" stroke-opacity="0.5"/>
+                    <rect x="135" y="116" width="24" height="89" rx="3" fill="rgba(201,164,108,0.28)" stroke="#C9A46C" stroke-opacity="0.6"/>
+                    <rect x="195" y="96" width="24" height="109" rx="3" fill="rgba(196,99,63,0.34)" stroke="#C4633F"/>
+                    <path d="M55 196 C125 174, 195 128, 265 130 C335 132, 392 84, 448 64" stroke="#C4633F" stroke-width="2.1"/>
+                    <text x="42" y="52" fill="#C9A46C" font-family="JetBrains Mono" font-size="9" opacity="0.85">FERTIGATION • RENDEMENTS 20–29 t/ha</text>
+                  </svg>
+                  <div class="art-caption">
+                    <small>Stage en Exploitation Agricole • Larache</small>
+                    <strong>Fruits rouges export, fertigation &amp; élevage</strong>
+                  </div>
+                </div>
+                <span class="card-badge">01 • Stage Exploitation</span>
+                <span class="card-photo-role" hidden></span>
+                <span class="card-counter" hidden></span>
+                <button type="button" class="card-arrow prev" aria-label="Image précédente" hidden>&lsaquo;</button>
+                <button type="button" class="card-arrow next" aria-label="Image suivante" hidden>&rsaquo;</button>
+                <button type="button" class="card-zoom" hidden>🔍 Zoom</button>
+              </div>
+              <div class="card-body">
+                <div class="card-meta">12/2023 – 04/2024 (5 mois) &bull; Province de Larache</div>
+                <h3>Stage en exploitation agricole — Fruits rouges export &amp; élevage</h3>
+                <p>
+                  Immersion agronomique et socio-économique sur exploitation mixte export : suivi du fraisier (<em>Fortuna</em>, 4,4 ha) et framboisier (<em>Majestic</em>, 1,5 ha) sous tunnels, diagnostic du réseau goutte-à-goutte et fertigation sur sol sableux, lutte phytosanitaire (mildiou, botrytis, drosophile), conduite bovine/ovine, encadrement de 20–30 saisonniers et analyse des rendements 2019–2023.
+                </p>
+                <div class="card-proof">Performances 2019–2023 : fraise 20–29 t/ha • framboise 9–20 t/ha • 20–30 saisonniers</div>
+                <div class="tag-row"><span>Fertigation &amp; IPM</span><span>Élevage &amp; Export</span><span>Gestion d'exploitation</span></div>
+                <button type="button" class="dossier-trigger open-modal" data-project="larache">Ouvrir la fiche technique →</button>
+              </div>
+            </article>
+
+            <!-- CARTE 3 : PROJET COLLECTIF DPA BENGUERIR — REHAMNA -->
+            <article class="bento-card spotlight-card reveal" data-project="rehamna" data-category="env agro">
+              <div class="card-media">
+                <img class="proj-img" src="" alt="" hidden />
+                <div class="art-canvas">
+                  <svg class="art-svg" viewBox="0 0 500 280" fill="none" aria-hidden="true">
+                    <circle cx="250" cy="134" r="88" stroke="#C9A46C" stroke-opacity="0.28" stroke-dasharray="6 6"/>
+                    <circle cx="250" cy="134" r="52" stroke="#C4633F" stroke-opacity="0.52"/>
+                    <line x1="140" y1="134" x2="360" y2="134" stroke="#C9A46C" stroke-opacity="0.25"/>
+                    <line x1="250" y1="36" x2="250" y2="230" stroke="#C9A46C" stroke-opacity="0.25"/>
+                    <path d="M45 215 Q165 168 275 192 T465 142" stroke="#C9A46C" stroke-width="1.4"/>
+                    <text x="36" y="48" fill="#C9A46C" font-family="JetBrains Mono" font-size="9" opacity="0.85">DPA BENGUERIR • SIG &amp; CAPACITÉ DE CHARGE</text>
+                  </svg>
+                  <div class="art-caption">
+                    <small>Projet Collectif DPA Benguerir • Rehamna</small>
+                    <strong>Potentialités pastorales &amp; faisabilité cameline</strong>
+                  </div>
+                </div>
+                <span class="card-badge">04 • Projet Collectif DPA</span>
+                <span class="card-photo-role" hidden></span>
+                <span class="card-counter" hidden></span>
+                <button type="button" class="card-arrow prev" aria-label="Image précédente" hidden>&lsaquo;</button>
+                <button type="button" class="card-arrow next" aria-label="Image suivante" hidden>&rsaquo;</button>
+                <button type="button" class="card-zoom" hidden>🔍 Zoom</button>
+              </div>
+              <div class="card-body">
+                <div class="card-meta">01/2026 – 02/2026 (2 mois) &bull; DPA de Benguerir — Région des Rehamna</div>
+                <h3>Projet collectif — Potentialités pastorales, SIG &amp; faisabilité cameline</h3>
+                <p>
+                  Étude intégrée commanditée par la <strong>Direction Provinciale de l'Agriculture (DPA) de Benguerir</strong> face à la dégradation des parcours : cartographie SIG (étages bioclimatiques, pédologie, unités homogènes), inventaire phytoécologique et capacité de charge, enquêtes socio-économiques auprès des éleveurs et synthèse d'aide à la décision.
+                </p>
+                <div class="card-proof">Commanditaire : DPA Benguerir • Cartes SIG (QGIS) • Capacité de charge &amp; enquêtes</div>
+                <div class="tag-row"><span>Zonage SIG</span><span>Capacité de charge</span><span>Enquêtes socio-éco</span></div>
+                <button type="button" class="dossier-trigger open-modal" data-project="rehamna">Ouvrir la fiche technique →</button>
+              </div>
+            </article>
+
+            <!-- CARTE 4 : STAGE DE RECONNAISSANCE DES ÉCOSYSTÈMES -->
+            <article class="bento-card spotlight-card reveal" data-project="tournee" data-category="env agro">
+              <div class="card-media">
+                <img class="proj-img" src="" alt="" hidden />
+                <div class="art-canvas">
+                  <svg class="art-svg" viewBox="0 0 500 280" fill="none" aria-hidden="true">
+                    <path d="M25 220 L115 135 L195 168 L295 78 L385 128 L475 58" stroke="#C9A46C" stroke-width="1.8"/>
+                    <path d="M25 238 L115 162 L195 190 L295 110 L385 154 L475 90" stroke="#24473B" stroke-width="2.2"/>
+                    <line x1="295" y1="78" x2="295" y2="238" stroke="#C4633F" stroke-dasharray="3 4" stroke-opacity="0.7"/>
+                    <text x="36" y="48" fill="#C9A46C" font-family="JetBrains Mono" font-size="9" opacity="0.85">MAÂMORA • MOYEN ATLAS • STEPPES ALFATIÈRES</text>
+                  </svg>
+                  <div class="art-caption">
+                    <small>Stage de Reconnaissance • IAV Hassan II</small>
+                    <strong>Écosystèmes forestiers, pastoraux &amp; restauration</strong>
+                  </div>
+                </div>
+                <span class="card-badge">02 • Stage Reconnaissance</span>
+                <span class="card-photo-role" hidden></span>
+                <span class="card-counter" hidden></span>
+                <button type="button" class="card-arrow prev" aria-label="Image précédente" hidden>&lsaquo;</button>
+                <button type="button" class="card-arrow next" aria-label="Image suivante" hidden>&rsaquo;</button>
+                <button type="button" class="card-zoom" hidden>🔍 Zoom</button>
+              </div>
+              <div class="card-body">
+                <div class="card-meta">05/2025 – 06/2025 (2 mois) &bull; Maâmora, Moyen Atlas (Ifrane–Azrou–El Hajeb) &amp; Steppes</div>
+                <h3>Stage de reconnaissance — Écosystèmes forestiers, pastoraux &amp; restauration</h3>
+                <p>
+                  Diagnostic biogéographique comparé des grands ensembles marocains (subéraie, cédraie, steppes alfatières) : gradients bioclimatiques et floristiques, analyse du dépérissement climatique et des pressions anthropiques, gouvernance pastorale coutumière (<em>agdal</em>) et solutions de restauration (cactus, <em>Atriplex</em>, semences, Waterboxx).
+                </p>
+                <div class="card-proof">Terrains : Maâmora, Moyen Atlas, Steppes • Agdal • Restauration (Atriplex, Waterboxx)</div>
+                <div class="tag-row"><span>Biogéographie</span><span>Dépérissement</span><span>Restauration &amp; Agdal</span></div>
+                <button type="button" class="dossier-trigger open-modal" data-project="tournee">Ouvrir la fiche technique →</button>
+              </div>
+            </article>
+
+            <!-- CARTE 5 : PFE — ÉCOPHYSIOLOGIE VÉGÉTALE (UM6P CAES) -->
+            <article class="bento-card spotlight-card reveal" data-project="mfe" data-category="env">
+              <div class="card-media">
+                <img class="proj-img" src="" alt="" hidden />
+                <div class="art-canvas warm">
+                  <svg class="art-svg" viewBox="0 0 500 280" fill="none" aria-hidden="true">
+                    <rect x="46" y="64" width="94" height="52" stroke="#C9A46C" stroke-opacity="0.48"/>
+                    <rect x="154" y="64" width="94" height="52" stroke="#C4633F" stroke-opacity="0.65"/>
+                    <rect x="262" y="64" width="94" height="52" stroke="#C9A46C" stroke-opacity="0.48"/>
+                    <path d="M54 218 C135 162, 225 198, 305 148 C370 112, 415 135, 455 96" stroke="#C9A46C" stroke-width="1.9"/>
+                    <text x="46" y="48" fill="#C9A46C" font-family="JetBrains Mono" font-size="9" opacity="0.85">SPLIT-SPLIT-PLOT • 166 COURBES P–V • REML (R)</text>
+                  </svg>
+                  <div class="art-caption">
+                    <small>PFE • UM6P – CAES Benguerir</small>
+                    <strong>Écophysiologie végétale &amp; stratégies hydrauliques forestières</strong>
+                  </div>
+                </div>
+                <span class="card-badge">05 • PFE / MFE UM6P</span>
+                <span class="card-photo-role" hidden></span>
+                <span class="card-counter" hidden></span>
+                <button type="button" class="card-arrow prev" aria-label="Image précédente" hidden>&lsaquo;</button>
+                <button type="button" class="card-arrow next" aria-label="Image suivante" hidden>&rsaquo;</button>
+                <button type="button" class="card-zoom" hidden>🔍 Zoom</button>
+              </div>
+              <div class="card-body">
+                <div class="card-meta">03/2026 – 08/2026 (6 mois) &bull; UM6P – CAES, Benguerir • Mention Très honorable avec félicitations</div>
+                <h3>PFE — Écophysiologie végétale &amp; stratégies hydrauliques forestières</h3>
+                <p>
+                  Dispositif split-split-plot semi-aride (<em>C. siliqua</em>, <em>E. camaldulensis</em>, <em>M. oleifera</em> × 3 régimes hydriques × 3 amendements) : inventaire de 1 720 emplacements (582 arbres appariés ; ~3 000 supervisés), 166 courbes pression–volume (Scholander) et modèles mixtes REML sous R identifiant 3 stratégies distinctes face au stress hydrique.
+                </p>
+                <div class="card-proof">166 courbes P–V • 582 appariés (~3 000 supervisés) • LMM REML (R) • Très honorable</div>
+                <div class="tag-row"><span>Écophysiologie</span><span>Reboisement</span><span>Modèles mixtes (R)</span><span>UM6P CAES</span></div>
+                <button type="button" class="dossier-trigger open-modal" data-project="mfe">Ouvrir la fiche technique →</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPITRE 04 : BOÎTE À OUTILS, NORMES & LANGUES -->
+    <section class="dark-band" id="ch4">
+      <div class="container">
+        <div class="editorial-head reveal">
+          <div>
+            <div class="chapter-tag">04 — Stack Opérationnel, Normes &amp; Langues</div>
+            <h2>Boîte à Outils <em>&amp; Langues</em></h2>
+          </div>
+        </div>
+
+        <div class="toolkit-grid">
+          <article class="toolkit-card reveal">
+            <div class="toolkit-head">
+              <h3>SIG, Télédétection &amp; Terrain</h3>
+              <span>Géomatique &amp; Mesures</span>
+            </div>
+            <div class="toolkit-chips">
+              <span class="tool-chip accent">QGIS</span>
+              <span class="tool-chip accent">ArcGIS Pro</span>
+              <span class="tool-chip accent">Google Earth Engine</span>
+              <span class="tool-chip">ENVI</span>
+              <span class="tool-chip">Sentinel-2 / Random Forest</span>
+              <span class="tool-chip">GPS / Haglöf Geo 2</span>
+              <span class="tool-chip">Scholander (Courbes P–V)</span>
+            </div>
+            <p class="toolkit-note">
+              Cartographie normée (états initiaux EIES, pédologie, terroirs, bioclimat, EPSG:26191), télédétection multi-indices (NDVI, EVI, NDWI, MSI, NDRE1), classification supervisée et mesures écophysiologiques de précision.
+            </p>
+          </article>
+
+          <article class="toolkit-card reveal">
+            <div class="toolkit-head">
+              <h3>Data Science, Stats &amp; Rédaction</h3>
+              <span>Analyse &amp; Livrables</span>
+            </div>
+            <div class="toolkit-chips">
+              <span class="tool-chip accent">R (REML, lme4, emmeans, Tukey)</span>
+              <span class="tool-chip accent">Python (Pandas, GeoPandas, SciPy)</span>
+              <span class="tool-chip">Matplotlib / ggplot2</span>
+              <span class="tool-chip">LaTeX</span>
+              <span class="tool-chip">Excel avancé</span>
+              <span class="tool-chip">Access</span>
+            </div>
+            <p class="toolkit-note">
+              Traitement de jeux de données complexes (~3 000 arbres supervisés, 166 courbes P–V), modèles linéaires mixtes split-split-plot (REML), tableaux de bord KPI et édition scientifique/institutionnelle structurée.
+            </p>
+          </article>
+
+          <article class="toolkit-card reveal">
+            <div class="toolkit-head">
+              <h3>Référentiels, Lois &amp; Marchés</h3>
+              <span>Conformité BET</span>
+            </div>
+            <div class="toolkit-chips">
+              <span class="tool-chip accent">Loi 12-03 &amp; Loi 49-17</span>
+              <span class="tool-chip accent">Décret n° 2-22-431</span>
+              <span class="tool-chip">EIE / EIES / NIE / EES</span>
+              <span class="tool-chip">Séquence ERC &amp; PGES</span>
+              <span class="tool-chip">Cadre Logique &amp; MEL</span>
+              <span class="tool-chip">Standards ESG / SFI</span>
+            </div>
+            <p class="toolkit-note">
+              Maîtrise du cadre réglementaire marocain des évaluations environnementales et de la passation des marchés publics (décryptage CPS/RC, mémoires techniques et BPU).
+            </p>
+          </article>
+
+          <article class="toolkit-card reveal">
+            <div class="toolkit-head">
+              <h3>Langues &amp; Mobilité</h3>
+              <span>Déploiement</span>
+            </div>
+            <div class="toolkit-chips">
+              <span class="tool-chip accent">Arabe (Maternel)</span>
+              <span class="tool-chip accent">Français (Bilingue)</span>
+              <span class="tool-chip accent">Anglais (C1 — EF SET 2026)</span>
+              <span class="tool-chip">Permis B</span>
+              <span class="tool-chip">Basé à Rabat</span>
+              <span class="tool-chip">Mobile Maroc &amp; International</span>
+            </div>
+            <p class="toolkit-note">
+              Rédaction et soutenance courantes en français et en anglais (niveau C1 certifié) pour les missions nationales et les dossiers techniques auprès des bailleurs internationaux.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPITRE 05 : TRAJECTOIRE ACADÉMIQUE & CERTIFICATIONS -->
+    <section class="paper-band" id="ch5">
+      <div class="container">
+        <div class="editorial-head reveal">
+          <div>
+            <div class="eyebrow">05 — Cursus d'Ingénieur d'État</div>
+            <h2>Trajectoire Académique <em>IAV Hassan II</em></h2>
+          </div>
+        </div>
+
+        <div class="career-map-card reveal" id="careerMapCard">
+          <div class="map-topbar">
+            <div class="map-coords"><span>🧭 PARCOURS CURSUS // IAV HASSAN II</span><span>&bull;</span><span id="mapCounter">ÉTAPE 01 / 05</span></div>
+            <div class="map-controls">
+              <button type="button" class="map-btn primary" id="replayJourney">▶ Rejouer le trajet</button>
+              <button type="button" class="map-btn" id="prevStep">← Précédente</button>
+              <button type="button" class="map-btn" id="nextStep">Suivante →</button>
+            </div>
+          </div>
+
+          <div class="map-canvas-wrap">
+            <svg class="career-svg" id="careerSvg" viewBox="0 0 1000 325" aria-label="Carte animée du parcours académique">
+              <defs>
+                <linearGradient id="routeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#C9A46C"/><stop offset="60%" stop-color="#E7BE73"/><stop offset="100%" stop-color="#C4633F"/>
+                </linearGradient>
+              </defs>
+              <path d="M-20 290 C 200 220, 340 310, 560 250 C 780 190, 880 265, 1020 210" fill="none" stroke="rgba(201,164,108,0.10)" stroke-width="1"/>
+              <path d="M-20 80 C 220 30, 400 130, 620 75 C 820 25, 920 90, 1020 55" fill="none" stroke="rgba(201,164,108,0.10)" stroke-width="1"/>
+              <g transform="translate(945, 52)" opacity="0.55">
+                <circle cx="0" cy="0" r="22" fill="none" stroke="#C9A46C" stroke-width="0.8" stroke-dasharray="3 3"/>
+                <path d="M0 -18 L3 -3 L18 0 L3 3 L0 18 L-3 3 L-18 0 L-3 -3 Z" fill="none" stroke="#C9A46C" stroke-width="1"/>
+                <text x="0" y="-25" text-anchor="middle" fill="#C9A46C" font-family="JetBrains Mono" font-size="9">N</text>
+              </g>
+              <path class="route-base" d="M 100 220 C 185 220, 210 110, 295 110 C 380 110, 415 215, 500 215 C 585 215, 620 100, 705 100 C 790 100, 825 185, 900 185"/>
+              <path class="route-progress" id="careerRoute" d="M 100 220 C 185 220, 210 110, 295 110 C 380 110, 415 215, 500 215 C 585 215, 620 100, 705 100 C 790 100, 825 185, 900 185"/>
+
+              <g class="wp-group active" data-step="0" transform="translate(100, 220)" tabindex="0" role="button" aria-label="Étape 1 : BAC SVT">
+                <circle class="wp-halo" r="20"/><circle class="wp-core" r="14"/>
+                <text class="wp-num" y="0">01</text><text class="wp-title" y="42">BAC SVT</text><text class="wp-year" y="59">2021 • Très Bien</text>
+              </g>
+              <g class="wp-group" data-step="1" transform="translate(295, 110)" tabindex="0" role="button" aria-label="Étape 2 : APESA">
+                <circle class="wp-halo" r="20"/><circle class="wp-core" r="14"/>
+                <text class="wp-num" y="0">02</text><text class="wp-title" y="-44">APESA</text><text class="wp-year" y="-28">2021–2022 • IAV</text>
+              </g>
+              <g class="wp-group" data-step="2" transform="translate(500, 215)" tabindex="0" role="button" aria-label="Étape 3 : Agronomie Générale">
+                <circle class="wp-halo" r="20"/><circle class="wp-core" r="14"/>
+                <text class="wp-num" y="0">03</text><text class="wp-title" y="42">AGRONOMIE GÉNÉRALE</text><text class="wp-year" y="59">2022–2024 • Tronc commun</text>
+              </g>
+              <g class="wp-group" data-step="3" transform="translate(705, 100)" tabindex="0" role="button" aria-label="Étape 4 : Ressources Naturelles et Environnement">
+                <circle class="wp-halo" r="20"/><circle class="wp-core" r="14"/>
+                <text class="wp-num" y="0">04</text><text class="wp-title" y="-44">RESSOURCES NAT. &amp; ENV.</text><text class="wp-year" y="-28">2024–2025 • CIRF &amp; Écosystèmes</text>
+              </g>
+              <g class="wp-group" data-step="4" transform="translate(900, 185)" tabindex="0" role="button" aria-label="Étape 5 : Écologie et Management MEPAF">
+                <circle class="wp-halo" r="20"/><circle class="wp-core" r="14"/>
+                <text class="wp-num" y="0">05</text><text class="wp-title" y="42">ÉCOLOGIE &amp; MANAGEMENT</text><text class="wp-year" y="59">2025–2026 • DPA &amp; PFE UM6P</text>
+              </g>
+
+              <g id="travelerMarker" transform="translate(100, 220)"><circle class="traveler-pulse" r="12"/><circle class="traveler-dot" r="6"/></g>
+            </svg>
+          </div>
+
+          <div class="stage-pills" id="stagePills">
+            <button type="button" class="stage-pill active" data-step="0"><small>01 • 2021</small><strong>BAC SVT</strong></button>
+            <button type="button" class="stage-pill" data-step="1"><small>02 • 2021–2022</small><strong>APESA</strong></button>
+            <button type="button" class="stage-pill" data-step="2"><small>03 • 2022–2024</small><strong>Agronomie Générale</strong></button>
+            <button type="button" class="stage-pill" data-step="3"><small>04 • 2024–2025</small><strong>Ressources Nat. &amp; Env.</strong></button>
+            <button type="button" class="stage-pill" data-step="4"><small>05 • 2025–2026</small><strong>Écologie &amp; Management (MEPAF)</strong></button>
+          </div>
+
+          <div class="waypoint-detail" id="waypointDetail"></div>
+        </div>
+
+        <div class="ledger-grid">
+          <div class="ledger-col reveal">
+            <h3>Certifications <span>5 certificats</span></h3>
+            <div class="cred-list">
+              <div class="cred-row"><strong>ESG : Environmental, Social, and Governance</strong><span>LinkedIn &bull; 2026</span></div>
+              <div class="cred-row"><strong>Business Management and Leadership</strong><span>Coursera &bull; 2024</span></div>
+              <div class="cred-row"><strong>GIS for Climate Action</strong><span>Esri Academy</span></div>
+              <div class="cred-row"><strong>Imagery and Remote Sensing Mapping</strong><span>Coursera &bull; 2024</span></div>
+              <div class="cred-row"><strong>Anglais professionnel : niveau C1</strong><span>EF SET &bull; 2026</span></div>
+            </div>
+          </div>
+
+          <div class="ledger-col reveal">
+            <h3>Leadership &amp; Associatif <span>Gestion &amp; Coordination</span></h3>
+            <div class="asso-strip">
+              <ul>
+                <li><strong>Responsable Commission Invités, Accueil &amp; Parrainage</strong> — AMEIA, IAV Hassan II (2024–2025) : coordination institutionnelle et relations entreprises.</li>
+                <li><strong>Noyau d'organisation</strong> — Forum AMEIA-Entreprises, IAV Hassan II : interface directe avec les acteurs du secteur privé.</li>
+                <li><strong>Comité d'organisation</strong> — Caravane sociale Charity Seed (Béni Mellal-Khénifra) : logistique et gestion de projet terrain.</li>
+                <li><strong>Animateur pédagogique</strong> — Association Al Amal pour le Développement, Ouezzane.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPITRE 06 : CONTACT & RÉCEPTION DIRECTE D'OFFRES -->
+    <section class="contact-band" id="ch6">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <div class="chapter-tag">06 — Recrutement &amp; Missions</div>
+          <h2>Ouvrons le <em>dialogue</em></h2>
+          <p style="color:var(--light-muted); max-width:48ch;">
+            Disponible immédiatement en <strong>CDI, CDD ou mission d'expertise</strong> pour vos équipes en <strong>Bureau d'Études (BET)</strong>, cabinet de conseil, entreprise agro-industrielle ou projet de développement : EIE/EIES, montage et suivi-évaluation (MEL), appels d'offres, agronomie et SIG.
+          </p>
+
+          <div class="contact-cards">
+            <div class="c-row"><span>E-MAIL</span><div><a href="mailto:azizyoussef724@gmail.com">azizyoussef724@gmail.com</a><button type="button" class="copy-pill" id="copyEmail" data-email="azizyoussef724@gmail.com">Copier</button></div></div>
+            <div class="c-row"><span>TÉLÉPHONE</span><a href="tel:+212778856744">+212 778 85 67 44</a></div>
+            <div class="c-row"><span>LINKEDIN</span><a href="https://www.linkedin.com/in/youssef-aziz/" target="_blank" rel="noopener noreferrer">linkedin.com/in/youssef-aziz ↗</a></div>
+            <div class="c-row"><span>DOSSIER PDF</span><a href="cv-youssef-aziz.pdf" target="_blank" rel="noopener noreferrer">Télécharger le CV complet (PDF) ↗</a></div>
+            <div class="c-row"><span>MOBILITÉ</span><span>Basé à Rabat, Maroc &bull; Permis B &bull; Déplacements nationaux &amp; internationaux</span></div>
+          </div>
+        </div>
+
+        <form class="studio-form reveal" id="contactForm" action="" method="POST">
+          <h3>Transmettre une offre ou proposition</h3>
+          <p class="form-sub">Les messages et propositions sont acheminés vers <strong>azizyoussef724@gmail.com</strong>.</p>
+
+          <div class="form-row-2">
+            <div class="f-group">
+              <label for="name">Nom / BET / Entreprise</label>
+              <input type="text" id="name" name="name" placeholder="Ex. : Direction Technique BET / RH" required />
+            </div>
+            <div class="f-group">
+              <label for="email">Votre e-mail professionnel</label>
+              <input type="email" id="email" name="email" placeholder="nom@entreprise.com" required />
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="f-group">
+              <label for="offerType">Type d'opportunité</label>
+              <select id="offerType" name="offerType">
+                <option value="Recrutement CDI / CDD">Recrutement CDI / CDD</option>
+                <option value="Mission BET / Consultation">Mission BET / Consultation</option>
+                <option value="Appui Appel d'Offres / EIES">Appui Appel d'Offres / EIES</option>
+                <option value="Prise de contact / Entretien">Prise de contact / Entretien</option>
+              </select>
+            </div>
+            <div class="f-group">
+              <label for="subject">Objet</label>
+              <input type="text" id="subject" name="subject" placeholder="Ex. : Ingénieur Environnement &amp; Projets" required />
+            </div>
+          </div>
+
+          <div class="f-group">
+            <label for="message">Détails de l'offre ou du besoin</label>
+            <textarea id="message" name="message" rows="4" placeholder="Précisez le poste, la mission, la localisation ou vos créneaux d'entretien..." required></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" id="submitBtn" class="btn-luxury btn-brass">Envoyer l'offre par e-mail →</button>
+            <button type="button" id="copyMsgBtn" class="btn-luxury btn-copper-outline" style="color:var(--ink); border-color:var(--line-light);">Copier le message</button>
+          </div>
+
+          <div class="form-alt-links">
+            <span>Messagerie navigateur :</span>
+            <button type="button" id="gmailFallbackBtn" class="alt-link-btn">Ouvrir directement dans Gmail Web ↗</button>
+          </div>
+
+          <p class="mono" id="formStatus" style="margin:10px 0 0; font-size:0.78rem; color:var(--copper);" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>&copy; <span id="year"></span> Youssef AZIZ — Ingénieur d'État en Agronomie (IAV Hassan II)</span>
+      <a href="#ch1" style="color:var(--brass);">Retour au sommet ↑</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true">
+    <div class="modal-sheet" id="modalSheet" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="close-circle" id="closeModal" aria-label="Fermer">&times;</button>
+      <span class="mono" id="modalTag" style="font-size:0.74rem; color:var(--copper);"></span>
+      <h2 id="modalTitle"></h2>
+      <p class="mono" id="modalMeta" style="font-size:0.78rem; color:var(--ink-muted); margin-bottom:6px;"></p>
+      <div class="modal-kpis" id="modalKpis"></div>
+      <div id="modalBody"></div>
+      <div id="modalGalleryWrap" style="margin-top:20px; padding-top:16px; border-top:1px solid var(--line-light);">
+        <h4 style="margin:0 0 8px; font-family:'JetBrains Mono', monospace; font-size:0.74rem; text-transform:uppercase; color:var(--copper);">Visuels &amp; Livrables (Cliquer pour agrandir)</h4>
+        <div class="modal-thumbs" id="modalThumbs"></div>
+      </div>
+      <div class="modal-footer-nav">
+        <button type="button" class="modal-nav-btn" id="modalPrev">← Fiche précédente</button>
+        <span class="mono" id="modalPager" style="font-size:0.72rem; color:var(--ink-muted);"></span>
+        <button type="button" class="modal-nav-btn" id="modalNext">Fiche suivante →</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button type="button" class="close-circle" id="closeLightbox" style="top:18px; right:22px; z-index:5;" aria-label="Fermer">&times;</button>
+    <div class="lb-stage">
+      <button type="button" class="lb-btn lb-prev" id="lbPrev" aria-label="Image précédente">&lsaquo;</button>
+      <img id="lightboxImg" src="" alt="" />
+      <button type="button" class="lb-btn lb-next" id="lbNext" aria-label="Image suivante">&rsaquo;</button>
+      <p class="lb-cap" id="lightboxCaption"></p>
+      <div class="lb-thumbs" id="lbThumbs"></div>
+    </div>
+  </div>
+
+  <script>
+    // 1. CONFIGURATION PUBLICATION & RÉCEPTION D'OFFRES
+    const CONTACT_EMAIL = 'azizyoussef724@gmail.com';
+    // Pour recevoir les formulaires directement dans votre boîte mail sans ouvrir le client mail du visiteur :
+    // Créez un endpoint gratuit sur https://formspree.io (lié à azizyoussef724@gmail.com) et collez l'URL ci-dessous :
+    const FORM_ENDPOINT = 'https://formspree.io/f/mjyrjjkl'; // Ex: 'https://formspree.io/f/votre_id'
+
+    // Les médias sont relatifs au dossier qui contient cette page HTML (assets/).
+    const ASSET_BASE = new URL('./', document.baseURI);
+    const assetUrl = path => new URL(path, ASSET_BASE).href;
+    const HERO_PHOTO_SRC = 'assets/photo.png';
+
+    // 2. PHOTOS PAR MISSION
+    const PROJECT_GALLERIES = {
+      suberaie: [
+        { src: 'assets/CIRF/cirf 1.jpeg', role: 'Exécution terrain', caption: 'Exécution terrain — Relevés en subéraie (CIRF)' },
+        { src: 'assets/CIRF/CIRF 4.png', role: 'Livrable scientifique', caption: 'Livrable cartographique SIG — Vitalité de la subéraie (CIRF)' },
+        { src: 'assets/CIRF/cirf 5.png', role: 'Analyse spectrale', caption: 'Livrable GEE / Sentinel-2 — Suivi multi-temporel' },
+        { src: 'assets/CIRF/cirf 6.png', role: 'Livrable scientifique', caption: 'Analyse et suivi de la subéraie (CIRF)' }
+      ],
+      larache: [
+        { src: 'assets/EXPLOITATION/WhatsApp Image 2026-12-25 at 21.01.52.jpeg', role: 'Exploitation agricole', caption: 'Conduite des cultures sous abris-serres (Larache)' },
+        { src: 'assets/EXPLOITATION/WhatsApp Image 2026-12-25 at 21.01.52 (1).jpeg', role: 'Exploitation agricole', caption: 'Suivi cultural — Fruits rouges export' },
+        { src: 'assets/EXPLOITATION/WhatsApp Image 2026-12-25 at 21.01.53.jpeg', role: 'Exploitation agricole', caption: 'Système de production et équipements d\'irrigation' },
+        { src: 'assets/EXPLOITATION/WhatsApp Image 2026-12-25 at 21.01.53 (1).jpeg', role: 'Exploitation agricole', caption: 'Terrain d\'exploitation agricole (Larache)' },
+        { src: 'assets/EXPLOITATION/WhatsApp Image 2026-12-25 at 21.02.01.jpeg', role: 'Exploitation agricole', caption: 'Activité d\'exploitation et suivi technique' }
+      ],
+      rehamna: [
+        { src: 'assets/REHAMNA/Carte des altitudes.png', role: 'Livrable scientifique', caption: 'Livrable SIG — Carte des altitudes des Rehamna' },
+        { src: 'assets/REHAMNA/Carte des unitée de reliéf.png', role: 'Livrable scientifique', caption: 'Livrable SIG — Carte des unités de relief' },
+        { src: 'assets/REHAMNA/Carte des unités de relief_page-0001.jpg', role: 'Livrable scientifique', caption: 'Carte des unités de relief — Rehamna' },
+        { src: 'assets/REHAMNA/Faciès pastoraux et sylvo-pastoraux - Rehamna_page-0001.jpg', role: 'Livrable scientifique', caption: 'Faciès pastoraux et sylvo-pastoraux — Rehamna' },
+        { src: 'assets/REHAMNA/Faciès.png', role: 'Livrable scientifique', caption: 'Livrable SIG — Faciès et dynamique des parcours' },
+        { src: 'assets/REHAMNA/Terroirs.png', role: 'Livrable scientifique', caption: 'Livrable SIG — Cartographie des terroirs pastoraux' },
+        { src: 'assets/REHAMNA/la carte du réseau hydrographique.png', role: 'Livrable scientifique', caption: 'Livrable SIG — Réseau hydrographique des Rehamna' },
+        { src: 'assets/REHAMNA/la carte du réseau hydrographique_page-0001.jpg', role: 'Livrable scientifique', caption: 'Carte du réseau hydrographique — Rehamna' },
+        { src: 'assets/REHAMNA/WhatsApp Image 2026-12-26 at 02.06.13.jpeg', role: 'Terrain', caption: 'Prospection et relevés pastoraux — Rehamna' },
+        { src: 'assets/REHAMNA/WhatsApp Image 2026-12-26 at 02.06.28.jpeg', role: 'Terrain', caption: 'Enquêtes et mesures sur parcours — Rehamna' },
+        { src: 'assets/REHAMNA/WhatsApp Image 2026-12-26 at 02.06.28 (1).jpeg', role: 'Terrain', caption: 'Caractérisation des faciès pastoraux — Rehamna' },
+        { src: 'assets/REHAMNA/WhatsApp Image 2026-12-26 at 02.06.28 (2).jpeg', role: 'Terrain', caption: 'Équipe et travaux de terrain — Rehamna' }
+      ],
+      tournee: [
+        { src: 'assets/RECO/reco 1 .jpeg', role: 'Exécution terrain', caption: 'Exécution terrain — Reconnaissance et relevés écosystémiques' },
+        { src: 'assets/RECO/reco 2.jpeg', role: 'Observation scientifique', caption: 'Diagnostic forestier et bioclimatique (Moyen Atlas)' },
+        { src: 'assets/RECO/reco 3.jpeg', role: 'Exécution terrain', caption: 'Reconnaissance des peuplements forestiers et pastoraux' },
+        { src: 'assets/RECO/reco 4.jpeg', role: 'Exécution terrain', caption: 'Observation des facteurs de dégradation et mise en repos' },
+        { src: 'assets/RECO/reco 5.jpeg', role: 'Observation scientifique', caption: 'Analyse des essences et gradients bioclimatiques' },
+        { src: 'assets/RECO/reco 7.jpeg', role: 'Exécution terrain', caption: 'Techniques de restauration des terres et suivi' },
+        { src: 'assets/RECO/WhatsApp Image 2026-12-26 at 02.06.29.jpeg', role: 'Exécution terrain', caption: 'Campagne biogéographique — Terrain' },
+        { src: 'assets/RECO/WhatsApp Image 2026-12-26 at 02.06.29 (2).jpeg', role: 'Exécution terrain', caption: 'Observations écosystémiques de terrain' },
+        { src: 'assets/RECO/WhatsApp Image 2026-12-26 at 02.06.30 (1).jpeg', role: 'Exécution terrain', caption: 'Tournée d\'étude des écosystèmes marocains' }
+      ],
+      mfe: [
+        { src: 'assets/PFE/Picture1.jpg', role: 'Livrable scientifique', caption: 'Dispositif & résultats — PFE Écophysiologie (UM6P CAES)' },
+        { src: 'assets/PFE/Picture1.png', role: 'Livrable scientifique', caption: 'Synthèse graphique des traits hydriques — PFE UM6P' },
+        { src: 'assets/PFE/Picture2.png', role: 'Livrable scientifique', caption: 'Analyse comparative des stratégies hydrauliques — PFE UM6P' },
+        { src: 'assets/PFE/pfe 4.jpeg', role: 'Exécution / Mesures', caption: 'Campagne de mesures écophysiologiques sur site (Benguerir)' }
+      ]
+    };
+
+    // 3. CARTE DU PARCOURS ACADÉMIQUE (5 ÉTAPES)
+    const ACADEMIC_STEPS = [
+      {
+        code: 'ÉTAPE 01 • 2021',
+        title: 'Baccalauréat Sciences de la Vie et de la Terre',
+        place: 'Mention Très bien',
+        desc: 'Socle scientifique rigoureux en biologie cellulaire et écologique, géologie appliquée et méthodes quantitatives.',
+        badges: ['SVT', 'Mention Très bien'],
+        x: 100
+      },
+      {
+        code: 'ÉTAPE 02 • 2021 – 2022',
+        title: 'APESA — Année Préparatoire aux Études Supérieures en Agronomie',
+        place: 'IAV Hassan II, Rabat',
+        desc: 'Cycle préparatoire sélectif intensif formant aux fondamentaux des sciences de l\'ingénieur agronome : biologie, chimie, mathématiques, physique et sciences de la terre.',
+        badges: ['IAV Hassan II', 'Cycle Préparatoire'],
+        x: 295
+      },
+      {
+        code: 'ÉTAPE 03 • 2022 – 2024',
+        title: 'Agronomie Générale (Tronc Commun Ingénieur)',
+        place: 'IAV Hassan II, Rabat • Stage Exploitation Larache (12/2023–04/2024)',
+        desc: 'Formation polyvalente d\'ingénieur agronome : phytotechnie, fertilité des sols, micro-irrigation et fertigation, protection intégrée (IPM), zootechnie, économie rurale et stage de 5 mois en exploitation export à Larache.',
+        badges: ['Agronomie Générale', 'Stage Larache (5 mois)'],
+        x: 500
+      },
+      {
+        code: 'ÉTAPE 04 • 2024 – 2025',
+        title: 'Ressources Naturelles et Environnement (Filière RNE)',
+        place: 'IAV Hassan II • Reconnaissance Écosystèmes (05–06/2025) & CIRF–ANEF (06–07/2025)',
+        desc: 'Spécialisation environnementale et outils BET : EIE/EIES (Lois 12-03 & 49-17), montage et suivi-évaluation de projets (MEL), tournée de reconnaissance des écosystèmes forestiers/pastoraux et stage SIG/télédétection au CIRF–ANEF.',
+        badges: ['EIES & Loi 49-17', 'CIRF – ANEF (91,7 %)', 'Écosystèmes & Agdal'],
+        x: 705
+      },
+      {
+        code: 'ÉTAPE 05 • 2025 – 2026',
+        title: 'Écologie & Management des Écosystèmes (MEPAF) — Ingénieur d\'État',
+        place: 'IAV Hassan II • Projet DPA Benguerir (01–02/2026) & PFE UM6P CAES (03–08/2026)',
+        desc: 'Diplôme d\'Ingénieur d\'État en Agronomie (Bac+5) combinant l\'étude pastorale SIG pour la DPA de Benguerir (Rehamna) et un PFE à l\'UM6P–CAES en écophysiologie forestière soutenu avec Mention Très honorable et félicitations du jury.',
+        badges: ['Ingénieur d\'État Bac+5', 'DPA Benguerir', 'PFE UM6P • Très honorable'],
+        x: 900
+      }
+    ];
+
+    // 4. FICHES DYNAMIQUES STRUCTURÉES (CONTENU RETRAVAILLÉ & EXÉCUTIF)
+    const PROJECT_ORDER = ['larache', 'tournee', 'suberaie', 'rehamna', 'mfe'];
+    const PROJECT_DETAILS = {
+      suberaie: {
+        tag: 'Stage d\'Application — Télédétection, SIG & Écologie forestière',
+        meta: 'Juin – Juillet 2025 (2 mois) • ANEF — CIRF (Service d\'Écologie, Biodiversité & Érosion des Sols), Rabat',
+        title: 'Diagnostic spectral et phytoécologique de la subéraie de Dar Es-Salam',
+        kpis: [
+          { value: '91,7 %', label: 'Précision globale (RF)' },
+          { value: 'Kappa 0,875', label: 'Robustesse classification' },
+          { value: 'Sentinel-2 (10 m)', label: 'GEE • EPSG:26191' },
+          { value: '5 indices', label: 'NDVI, EVI, NDWI, MSI, NDRE1' }
+        ],
+        html: `
+          <div class="modal-grid">
+            <div class="modal-block">
+              <h4>Contexte &amp; Problématique</h4>
+              <p>Réalisé au sein du Centre d'Innovation, de Recherche et de Formation (<strong>CIRF – ANEF</strong>), ce stage visait à évaluer spatialement le stress hydrique et l'état sanitaire d'un écosystème forestier périurbain (<em>Quercus suber</em> L.) en couplant imagerie satellitaire multi-spectrale et relevés écologiques de terrain.</p>
+            </div>
+            <div class="modal-block">
+              <h4>Protocole méthodologique &amp; Chaîne de traitement</h4>
+              <ul>
+                <li><strong>Prétraitement Google Earth Engine :</strong> Construction d'un composite médian estival Sentinel-2 niveau 2A (15 juin – 15 août 2024, résolution 10 m, couverture nuageuse &lt; 10 %) reprojeté dans le référentiel national <strong>Merchich / Nord Maroc (EPSG:26191)</strong>.</li>
+                <li><strong>Ingénierie des prédicteurs :</strong> Dérivation de cinq indices spectraux ciblant la vigueur foliaire (<code>NDVI</code>, <code>EVI</code>), la contrainte hydrique (<code>NDWI</code>, <code>MSI</code>) et la teneur en chlorophylle (<code>NDRE1</code>).</li>
+                <li><strong>Calibration terrain &amp; Apprentissage supervisé :</strong> Inventaire floristique qualitatif et quantitatif du sous-bois, couplé à une photo-interprétation avec extraction de signatures dans des zones tampons de 15 m, puis entraînement d'un classifieur <strong>Random Forest</strong> (50 arbres ; partition 70/30).</li>
+              </ul>
+            </div>
+            <div class="modal-block">
+              <h4>Résultats clés &amp; Diagnostic spatial</h4>
+              <ul>
+                <li>Discrimination fiable de trois strates sanitaires (<em>sain</em>, <em>intermédiaire</em>, <em>dégradé</em>) atteignant une <strong>précision globale de 91,7 %</strong> et un <strong>coefficient Kappa de 0,875</strong>.</li>
+                <li>Mise en évidence sous <strong>QGIS</strong> d'un gradient spatial ouest–est marqué par une vulnérabilité accrue dans le secteur oriental, corrélée aux pressions anthropiques de proximité.</li>
+              </ul>
+            </div>
+            <div class="modal-block accent">
+              <h4>Transposabilité directe en Bureau d'Études (EIES &amp; Aménagement)</h4>
+              <p>Chaîne méthodologique reproductible et immédiatement mobilisable pour l'<strong>état initial écologique (baseline)</strong> des EIE/EIES (Lois 12-03 &amp; 49-17), la cartographie de sensibilité forestière et le suivi diachronique des PGES.</p>
+            </div>
+          </div>`
+      },
+      larache: {
+        tag: 'Stage en Exploitation Agricole — Production Export &amp; Élevage',
+        meta: 'Décembre 2023 – Avril 2024 (5 mois) • Province de Larache (IAV Hassan II)',
+        title: 'Conduite technique, fertigation sous abri et audit socio-économique d\'une unité export',
+        kpis: [
+          { value: '5,9 ha', label: 'Abris-serres (Fraise & Framboise)' },
+          { value: '20–29 t/ha', label: 'Rendement fraise (2019–2023)' },
+          { value: '9–20 t/ha', label: 'Rendement framboise' },
+          { value: '20–30 op.', label: 'Main-d\'œuvre encadrée' }
+        ],
+        html: `
+          <div class="modal-grid">
+            <div class="modal-block">
+              <h4>Contexte &amp; Système de production</h4>
+              <p>Immersion de cinq mois au cœur d'une exploitation agricole mixte orientée vers l'exportation, associant la culture intensive sous serres-tunnels de fraisier (<em>cv. Fortuna</em>, 4,4 ha) et de framboisier (<em>cv. Majestic</em>, 1,5 ha) à un atelier d'élevage bovin laitier et ovin.</p>
+            </div>
+            <div class="modal-block">
+              <h4>Maîtrise agronomique &amp; Technique</h4>
+              <ul>
+                <li><strong>Itinéraire cultural &amp; Post-récolte :</strong> Suivi complet du cycle de production, depuis la préparation du sol jusqu'aux exigences de calibrage et de conditionnement pour l'export.</li>
+                <li><strong>Hydraulique &amp; Fertigation de précision :</strong> Audit du réseau d'irrigation localisée (forage, bassin de stockage, station de filtration) et adaptation du programme de fertigation aux contraintes d'un sol sableux à faible réserve utile.</li>
+                <li><strong>Protection intégrée (IPM) &amp; Élevage :</strong> Identification et suivi des bioagresseurs clés (mildiou, <em>Botrytis</em>, <em>Drosophila suzukii</em>) et analyse de la conduite zootechnique (rationnement, reproduction, prophylaxie).</li>
+              </ul>
+            </div>
+            <div class="modal-block">
+              <h4>Analyse de performance &amp; Gouvernance</h4>
+              <ul>
+                <li>Exploitation des séries pluriannuelles (2019–2023) attestant de performances soutenues : <strong>20 à 29 t/ha</strong> en fraise et <strong>9 à 20 t/ha</strong> en framboise.</li>
+                <li>Analyse socio-économique et managériale : diagnostic édaphique, pilotage des chantiers de récolte (<strong>20 à 30 ouvriers saisonniers</strong>) et lecture des engagements contractuels à l'export.</li>
+              </ul>
+            </div>
+            <div class="modal-block accent">
+              <h4>Valeur ajoutée Entreprises Agro-industrielles &amp; BET Agricoles</h4>
+              <p>Aptitude opérationnelle à diagnostiquer une unité de production irriguée, optimiser l'efficience hydro-minérale et évaluer la rentabilité technico-économique des filières agricoles.</p>
+            </div>
+          </div>`
+      },
+      rehamna: {
+        tag: 'Projet Collectif — Ingénierie Territoriale, Pastoralisme &amp; SIG',
+        meta: 'Janvier – Février 2026 (2 mois) • Commanditaire : DPA de Benguerir — Région des Rehamna',
+        title: 'Évaluation des potentialités pastorales et faisabilité de l\'élevage camelin',
+        kpis: [
+          { value: 'DPA Benguerir', label: 'Commanditaire institutionnel' },
+          { value: 'QGIS &amp; G. Earth', label: 'Zonage multi-thématique' },
+          { value: 'Biomasse / UF', label: 'Capacité de charge' },
+          { value: 'Enquêtes terrain', label: 'Socio-économie éleveurs' }
+        ],
+        html: `
+          <div class="modal-grid">
+            <div class="modal-block">
+              <h4>Contexte &amp; Commande institutionnelle</h4>
+              <p>Étude de terrain réalisée pour le compte de la <strong>Direction Provinciale de l'Agriculture (DPA) de Benguerir</strong> afin d'évaluer la faisabilité écologique et socio-économique de la réintroduction de l'élevage camelin comme levier d'adaptation face à la dégradation des parcours des Rehamna.</p>
+            </div>
+            <div class="modal-block">
+              <h4>Déploiement SIG &amp; Diagnostics de terrain</h4>
+              <ul>
+                <li><strong>Zonage territorial sous QGIS &amp; Google Earth :</strong> Production de la cartographie des étages bioclimatiques, de la couverture pédologique et délimitation des unités de terrain homogènes.</li>
+                <li><strong>Évaluation phytoécologique des parcours :</strong> Inventaires de la flore pastorale, mesures de biomasse (phytomasse, recouvrement, densité), estimation du disponible fourrager et calcul de la <strong>capacité de charge</strong>.</li>
+                <li><strong>Volet agropastoral &amp; Enquêtes participatives :</strong> Entretiens structurés auprès des éleveurs pour mesurer les dynamiques socio-économiques, l'acceptabilité et les stratégies de résilience des ménages.</li>
+              </ul>
+            </div>
+            <div class="modal-block">
+              <h4>Restitution &amp; Aide à la décision</h4>
+              <p>Consolidation des données biophysiques et socio-économiques en une synthèse technique opérationnelle formulant des recommandations de gestion durable et de valorisation des parcours dégradés en zone semi-aride.</p>
+            </div>
+            <div class="modal-block accent">
+              <h4>Valeur ajoutée BET (Volet Socio-économique, EIES &amp; MEL)</h4>
+              <p>Expérience directe de réponse à un besoin institutionnel réel (DPA), combinant cartographie thématique, diagnostic de ressources naturelles et concertation avec les parties prenantes locales.</p>
+            </div>
+          </div>`
+      },
+      tournee: {
+        tag: 'Stage de Reconnaissance — Biogéographie &amp; Restauration des Écosystèmes',
+        meta: 'Mai – Juin 2025 (2 mois) • Maâmora, Moyen Atlas (Ifrane, Azrou, El Hajeb) &amp; Steppes alfatières',
+        title: 'Diagnostic comparé des écosystèmes forestiers et pastoraux &amp; stratégies de restauration',
+        kpis: [
+          { value: '3 biomes', label: 'Subéraie, Cédraie, Steppes' },
+          { value: 'Agdal', label: 'Gouvernance coutumière' },
+          { value: 'Waterboxx', label: 'Plantation assistée' },
+          { value: 'Cactus / Atriplex', label: 'Espèces résistantes' }
+        ],
+        html: `
+          <div class="modal-grid">
+            <div class="modal-block">
+              <h4>Contexte &amp; Couverture géographique</h4>
+              <p>Campagne d'investigation de terrain conduite à travers plusieurs zones biogéographiques clés du Maroc — <strong>subéraie de la Maâmora</strong>, <strong>cédraie du Moyen Atlas</strong> (Ifrane, Azrou, El Hajeb) et <strong>steppes alfatières</strong> — pour analyser le fonctionnement et la résilience des milieux naturels.</p>
+            </div>
+            <div class="modal-block">
+              <h4>Axes d'analyse écologique &amp; territoriale</h4>
+              <ul>
+                <li><strong>Gradients bioclimatiques &amp; Peuplements :</strong> Observation des transitions altitudinales et édaphiques de végétation et caractérisation floristique des formations forestières et steppiques.</li>
+                <li><strong>Facteurs de vulnérabilité :</strong> Diagnostic croisé du dépérissement climatique (sécheresse, stress hydrique) et des pressions anthropiques (surpâturage, défrichement, prélèvement de bois énergie).</li>
+                <li><strong>Gouvernance &amp; Ingénierie de restauration :</strong> Étude du système traditionnel de mise en repos saisonnière (<em>agdal</em>), analyse d'espèces tolérantes à l'aridité (cactus, <em>Atriplex</em>), conservation des ressources semencières et évaluation de la plantation assistée par technologie <strong>Waterboxx</strong>.</li>
+              </ul>
+            </div>
+            <div class="modal-block accent">
+              <h4>Valeur ajoutée BET &amp; Projets d'Adaptation Climatique</h4>
+              <p>Culture de terrain multi-écosystèmes essentielle pour les schémas directeurs forestiers, plans d'aménagement de bassins versants et mesures de compensation/restauration écologique (ERC).</p>
+            </div>
+          </div>`
+      },
+      mfe: {
+        tag: 'Mémoire de Fin d\'Études (PFE) — Écophysiologie &amp; Recherche Appliquée',
+        meta: 'Mars – Août 2026 (6 mois) • UM6P – CAES, Benguerir • Mention Très honorable avec félicitations du jury',
+        title: 'Stratégies hydrauliques et traits foliaires de trois essences forestières sous stress hydrique',
+        kpis: [
+          { value: 'Très honorable', label: '+ Félicitations du jury' },
+          { value: '1 720 / ~3 000', label: 'Emplacements / Supervisés' },
+          { value: '166 courbes P–V', label: '152 validées (Scholander)' },
+          { value: 'REML + Tukey', label: 'Modèles mixtes sous R' }
+        ],
+        html: `
+          <div class="modal-grid">
+            <div class="modal-block">
+              <h4>Contexte &amp; Dispositif expérimental</h4>
+              <p>Conduit au sein du <em>College of Agriculture &amp; Environmental Sciences</em> (<strong>UM6P – CAES, Benguerir</strong>) sur une plantation semi-aride âgée de 7 ans, selon un plan en <strong>split-split-plot à 3 blocs</strong> croisant 3 essences (<em>Ceratonia siliqua</em>, <em>Eucalyptus camaldulensis</em>, <em>Moringa oleifera</em>), 3 régimes hydriques (goutte-à-goutte, bassin, pluvial) et 3 amendements du sol.</p>
+            </div>
+            <div class="modal-block">
+              <h4>Collecte expérimentale &amp; Modélisation statistique</h4>
+              <ul>
+                <li><strong>Inventaire &amp; Monitoring dendrométrique :</strong> Recensement de <strong>1 720 emplacements</strong> (603 arbres mesurables), suivi apparié de <strong>582 arbres (2023–2026)</strong>, supervision d'un parc d'environ <strong>3 000 arbres (7 essences)</strong> et échantillonnage/analyse des sols.</li>
+                <li><strong>Écophysiologie hydrique :</strong> Acquisition de <strong>166 courbes pression–volume</strong> à la chambre de Scholander sur <em>C. siliqua</em> et <em>E. camaldulensis</em> (<strong>152 retenues</strong> après contrôle qualité rigoureux), complétée par une étude exploratoire dédiée à <em>M. oleifera</em>.</li>
+                <li><strong>Inférence statistique sous R :</strong> Ajustement de modèles linéaires mixtes split-plot (<strong>REML</strong>) suivis de comparaisons post-hoc de <strong>Tukey</strong>.</li>
+              </ul>
+            </div>
+            <div class="modal-block">
+              <h4>Principaux résultats scientifiques</h4>
+              <ul>
+                <li><strong><em>Ceratonia siliqua</em> (Tolérance) :</strong> Point de perte de turgescence (&pi;<sub>tlp</sub>) significativement plus négatif que chez <em>E. camaldulensis</em> (<em>p</em> &lt; 0,001), sans effet significatif du régime d'irrigation.</li>
+                <li><strong><em>Eucalyptus camaldulensis</em> (Évitement stomatique) :</strong> Stratégie conservatrice par régulation stomatique précoce, corroborant les travaux de référence sur le site.</li>
+                <li><strong><em>Moringa oleifera</em> (Évitement phénologique) :</strong> Abscission foliaire déclenchée en amont de la perte de turgescence cellulaire.</li>
+              </ul>
+            </div>
+            <div class="modal-block accent">
+              <h4>Ce que ce PFE prouve pour un BET ou une Entreprise</h4>
+              <p>Rigueur scientifique validée au plus haut niveau académique, capacité à orchestrer des campagnes de mesures complexes sur de grands volumes de données et à produire des modèles d'aide à la décision (choix d'essences et pilotage hydrique en reboisement semi-aride).</p>
+            </div>
+          </div>`
+      }
+    };
+
+    // 5. INTERACTIONS UI & DYNAMISME
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const aura = document.getElementById('cursorAura');
+    if (window.matchMedia('(hover: hover)').matches && !reduceMotion) {
+      window.addEventListener('mousemove', e => {
+        aura.classList.add('active');
+        aura.style.left = e.clientX + 'px';
+        aura.style.top = e.clientY + 'px';
+      }, { passive: true });
+      document.querySelectorAll('a, button, .wp-group').forEach(el => {
+        el.addEventListener('mouseenter', () => aura.classList.add('hovered'));
+        el.addEventListener('mouseleave', () => aura.classList.remove('hovered'));
+      });
+      document.querySelectorAll('.spotlight-card').forEach(card => {
+        card.addEventListener('mousemove', e => {
+          const r = card.getBoundingClientRect();
+          card.style.setProperty('--mx', `${e.clientX - r.left}px`);
+          card.style.setProperty('--my', `${e.clientY - r.top}px`);
+        }, { passive: true });
+      });
+    }
+
+    // Menu mobile
+    const navToggle = document.getElementById('navToggle'), navLinks = document.getElementById('navLinks');
+    navToggle.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', String(open));
+    });
+    navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    }));
+
+    // Barre de progression & Scroll-Spy
+    const navProgress = document.getElementById('navProgress');
+    const floatingNav = document.getElementById('floatingNav');
+    const chapterIds = ['ch1', 'ch2', 'ch3', 'ch4', 'ch5', 'ch6'];
+    const railDots = document.querySelectorAll('.rail-dot'), topLinks = document.querySelectorAll('.nav-links a');
+
+    function updateScrollSpy() {
+      const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+      if (maxScroll > 0) navProgress.style.width = `${Math.min(100, (window.scrollY / maxScroll) * 100)}%`;
+      floatingNav.classList.toggle('scrolled', window.scrollY > 40);
+
+      let current = 'ch1';
+      chapterIds.forEach(id => {
+        const el = document.getElementById(id);
+        if (el) {
+          const absTop = el.getBoundingClientRect().top + window.scrollY;
+          if (window.scrollY >= absTop - 220) current = id;
+        }
+      });
+      railDots.forEach(d => d.classList.toggle('active', d.getAttribute('href') === `#${current}`));
+      topLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === `#${current}`));
+    }
+    window.addEventListener('scroll', updateScrollSpy, { passive: true });
+    updateScrollSpy();
+
+    // Révélation au défilement
+    const revObs = new IntersectionObserver(entries => {
+      entries.forEach((entry, idx) => {
+        if (entry.isIntersecting) {
+          setTimeout(() => entry.target.classList.add('visible'), Math.min(idx * 45, 180));
+          revObs.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08 });
+    document.querySelectorAll('.reveal:not(.visible)').forEach(el => revObs.observe(el));
+
+    // Portrait avec repli propre
+    const heroPhoto = document.getElementById('heroPhoto'), heroBlank = document.getElementById('heroBlank');
+    if (HERO_PHOTO_SRC.trim()) {
+      heroPhoto.onload = () => { heroPhoto.hidden = false; heroBlank.hidden = true; };
+      heroPhoto.onerror = () => { heroPhoto.hidden = true; heroBlank.hidden = false; };
+      heroPhoto.src = assetUrl(HERO_PHOTO_SRC);
+    }
+
+    // Galeries projets (encodage sûr, repli SVG si fichier manquant)
+    const cardState = {};
+    document.querySelectorAll('.bento-card').forEach(card => {
+      const key = card.dataset.project, gallery = PROJECT_GALLERIES[key] || [];
+      cardState[key] = 0;
+      const img = card.querySelector('.proj-img'), art = card.querySelector('.art-canvas');
+      const roleTag = card.querySelector('.card-photo-role'), counter = card.querySelector('.card-counter');
+      const prev = card.querySelector('.card-arrow.prev'), next = card.querySelector('.card-arrow.next'), zoom = card.querySelector('.card-zoom');
+
+      const showFallbackArt = () => {
+        img.hidden = true;
+        if (art) art.hidden = false;
+        zoom.hidden = true;
+        if (roleTag) roleTag.hidden = true;
+      };
+
+      const updateCardImg = () => {
+        if (!gallery.length) { showFallbackArt(); return; }
+        const item = gallery[cardState[key]];
+        img.onload = () => {
+          img.hidden = false;
+          if (art) art.hidden = true;
+          zoom.hidden = false;
+          if (roleTag && item.role) { roleTag.textContent = item.role; roleTag.hidden = false; }
+        };
+        img.onerror = showFallbackArt;
+        img.src = assetUrl(item.src);
+        img.alt = item.caption || '';
+        if (gallery.length > 1) {
+          counter.hidden = false; prev.hidden = false; next.hidden = false;
+          counter.textContent = `${cardState[key] + 1}/${gallery.length}`;
+        }
+      };
+
+      prev.addEventListener('click', () => { cardState[key] = (cardState[key] - 1 + gallery.length) % gallery.length; updateCardImg(); });
+      next.addEventListener('click', () => { cardState[key] = (cardState[key] + 1) % gallery.length; updateCardImg(); });
+      zoom.addEventListener('click', () => openLightbox(key, cardState[key]));
+      img.addEventListener('click', () => openLightbox(key, cardState[key]));
+      updateCardImg();
+    });
+
+    // Filtres projets avec rééquilibrage de la grille Bento
+    const filterPills = document.querySelectorAll('.filter-pill'), bentoCards = Array.from(document.querySelectorAll('.bento-card'));
+    function applyProjectFilter(filter) {
+      const visibleCards = [];
+      bentoCards.forEach(c => {
+        const show = filter === 'all' || c.dataset.category.split(' ').includes(filter);
+        c.classList.toggle('is-hidden', !show);
+        c.classList.remove('featured');
+        if (show) visibleCards.push(c);
+      });
+      if (visibleCards.length % 2 === 1 && visibleCards.length > 0) {
+        visibleCards[0].classList.add('featured');
+      }
+      if (!reduceMotion) {
+        visibleCards.forEach((c, i) => {
+          c.style.animation = 'none';
+          void c.offsetWidth;
+          c.style.animation = `fadeSlide 0.35s var(--ease) ${i * 40}ms both`;
+        });
+      }
+    }
+    filterPills.forEach(btn => btn.addEventListener('click', () => {
+      filterPills.forEach(b => {
+        b.classList.remove('active');
+        b.setAttribute('aria-pressed', 'false');
+      });
+      btn.classList.add('active');
+      btn.setAttribute('aria-pressed', 'true');
+      applyProjectFilter(btn.dataset.filter);
+    }));
+
+    // 6. CARTE PARCOURS ACADÉMIQUE
+    const careerRoute = document.getElementById('careerRoute'), travelerMarker = document.getElementById('travelerMarker');
+    const wpGroups = document.querySelectorAll('.wp-group'), stagePills = document.querySelectorAll('.stage-pill');
+    const waypointDetail = document.getElementById('waypointDetail'), mapCounter = document.getElementById('mapCounter');
+    const totalLen = careerRoute.getTotalLength();
+    careerRoute.style.strokeDasharray = totalLen;
+    careerRoute.style.strokeDashoffset = totalLen;
+
+    const stepLengths = ACADEMIC_STEPS.map(step => {
+      let bestLen = 0, minDiff = Infinity;
+      for (let l = 0; l <= totalLen; l += 2) {
+        const diff = Math.abs(careerRoute.getPointAtLength(l).x - step.x);
+        if (diff < minDiff) { minDiff = diff; bestLen = l; }
+      }
+      return bestLen;
+    });
+
+    let currentStep = 0, currentPathLen = 0, animFrame = null, autoPlayTimer = null;
+    function renderWaypointDetail(idx) {
+      const s = ACADEMIC_STEPS[idx];
+      mapCounter.textContent = `ÉTAPE 0${idx + 1} / 05`;
+      waypointDetail.innerHTML = `<div><span class="mono" style="font-size:0.74rem; color:var(--brass);">${s.code} &bull; ${s.place}</span><h3>${s.title}</h3><p>${s.desc}</p></div><div class="waypoint-badges">${s.badges.map(b => `<span>${b}</span>`).join('')}</div>`;
+    }
+    function updateStepStates(idx) {
+      wpGroups.forEach((g, i) => { g.classList.toggle('active', i === idx); g.classList.toggle('reached', i <= idx); });
+      stagePills.forEach((p, i) => p.classList.toggle('active', i === idx));
+    }
+    function goToStep(targetIdx, duration = 600) {
+      targetIdx = Math.max(0, Math.min(ACADEMIC_STEPS.length - 1, targetIdx));
+      currentStep = targetIdx; updateStepStates(targetIdx); renderWaypointDetail(targetIdx);
+      const startLen = currentPathLen, targetLen = stepLengths[targetIdx], startTime = performance.now();
+      if (animFrame) cancelAnimationFrame(animFrame);
+      const dur = reduceMotion ? 10 : duration;
+      function stepAnim(now) {
+        const t = Math.min((now - startTime) / dur, 1);
+        currentPathLen = startLen + (targetLen - startLen) * (1 - Math.pow(1 - t, 3));
+        careerRoute.style.strokeDashoffset = totalLen - currentPathLen;
+        const pt = careerRoute.getPointAtLength(currentPathLen);
+        travelerMarker.setAttribute('transform', `translate(${pt.x}, ${pt.y})`);
+        if (t < 1) animFrame = requestAnimationFrame(stepAnim); else currentPathLen = targetLen;
+      }
+      animFrame = requestAnimationFrame(stepAnim);
+    }
+    function stopAutoPlay() { if (autoPlayTimer) { clearInterval(autoPlayTimer); autoPlayTimer = null; } }
+    function playFullJourney() {
+      stopAutoPlay(); currentPathLen = 0; careerRoute.style.strokeDashoffset = totalLen; goToStep(0, 220);
+      if (reduceMotion) { goToStep(ACADEMIC_STEPS.length - 1, 10); return; }
+      let step = 0;
+      autoPlayTimer = setInterval(() => { step++; if (step >= ACADEMIC_STEPS.length) { stopAutoPlay(); return; } goToStep(step, 650); }, 1650);
+    }
+
+    wpGroups.forEach(g => {
+      g.addEventListener('click', () => { stopAutoPlay(); goToStep(Number(g.dataset.step)); });
+      g.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); stopAutoPlay(); goToStep(Number(g.dataset.step)); } });
+    });
+    stagePills.forEach(p => p.addEventListener('click', () => { stopAutoPlay(); goToStep(Number(p.dataset.step)); }));
+    document.getElementById('prevStep').addEventListener('click', () => { stopAutoPlay(); goToStep((currentStep - 1 + ACADEMIC_STEPS.length) % ACADEMIC_STEPS.length); });
+    document.getElementById('nextStep').addEventListener('click', () => { stopAutoPlay(); goToStep((currentStep + 1) % ACADEMIC_STEPS.length); });
+    document.getElementById('replayJourney').addEventListener('click', playFullJourney);
+
+    renderWaypointDetail(0);
+    const mapObs = new IntersectionObserver(entries => { if (entries[0].isIntersecting) { mapObs.disconnect(); playFullJourney(); } }, { threshold: 0.25 });
+    mapObs.observe(document.getElementById('careerMapCard'));
+
+    // 7. MODALE DYNAMIQUE & LIGHTBOX
+    const modal = document.getElementById('projectModal');
+    const modalSheet = document.getElementById('modalSheet');
+    let activeModalKey = 'suberaie';
+
+    function openProjectModal(key) {
+      const d = PROJECT_DETAILS[key], gal = PROJECT_GALLERIES[key] || [];
+      if (!d) return;
+      activeModalKey = key;
+
+      document.getElementById('modalTag').textContent = d.tag;
+      document.getElementById('modalTitle').textContent = d.title;
+      document.getElementById('modalMeta').textContent = d.meta;
+
+      const kpiWrap = document.getElementById('modalKpis');
+      kpiWrap.innerHTML = (d.kpis || []).map(k => `<div class="modal-kpi"><strong>${k.value}</strong><span>${k.label}</span></div>`).join('');
+
+      document.getElementById('modalBody').innerHTML = d.html;
+
+      const wrap = document.getElementById('modalGalleryWrap'), thumbs = document.getElementById('modalThumbs');
+      wrap.hidden = !gal.length; thumbs.innerHTML = '';
+      gal.forEach((item, idx) => {
+        const b = document.createElement('button'); b.type = 'button'; b.className = 'modal-thumb';
+        const imgEl = document.createElement('img'); imgEl.src = assetUrl(item.src); imgEl.alt = item.caption;
+        b.appendChild(imgEl);
+        b.onclick = () => openLightbox(key, idx);
+        thumbs.appendChild(b);
+      });
+
+      const orderIdx = PROJECT_ORDER.indexOf(key);
+      document.getElementById('modalPager').textContent = `FICHE 0${orderIdx + 1} / 0${PROJECT_ORDER.length}`;
+
+      modal.classList.add('open'); modal.setAttribute('aria-hidden', 'false'); document.body.classList.add('modal-open');
+      modalSheet.scrollTop = 0;
+      document.getElementById('closeModal').focus();
+    }
+
+    document.getElementById('modalPrev').addEventListener('click', () => {
+      const i = PROJECT_ORDER.indexOf(activeModalKey);
+      openProjectModal(PROJECT_ORDER[(i - 1 + PROJECT_ORDER.length) % PROJECT_ORDER.length]);
+    });
+    document.getElementById('modalNext').addEventListener('click', () => {
+      const i = PROJECT_ORDER.indexOf(activeModalKey);
+      openProjectModal(PROJECT_ORDER[(i + 1) % PROJECT_ORDER.length]);
+    });
+
+    const closeProjectModal = () => { modal.classList.remove('open'); modal.setAttribute('aria-hidden', 'true'); document.body.classList.remove('modal-open'); };
+    document.querySelectorAll('.open-modal').forEach(b => b.addEventListener('click', () => openProjectModal(b.dataset.project)));
+    document.getElementById('closeModal').addEventListener('click', closeProjectModal);
+    modal.addEventListener('click', e => { if (e.target === modal) closeProjectModal(); });
+
+    const lightbox = document.getElementById('lightbox');
+    let lbKey = null, lbIdx = 0;
+    function renderLb() {
+      const gal = PROJECT_GALLERIES[lbKey] || [];
+      if (!gal.length) return;
+      const item = gal[lbIdx];
+      document.getElementById('lightboxImg').src = assetUrl(item.src);
+      document.getElementById('lightboxImg').alt = item.caption;
+      document.getElementById('lightboxCaption').textContent = `${item.caption} (${lbIdx + 1} / ${gal.length})`;
+      document.getElementById('lbPrev').hidden = gal.length <= 1; document.getElementById('lbNext').hidden = gal.length <= 1;
+      const lbThumbs = document.getElementById('lbThumbs'); lbThumbs.innerHTML = '';
+      if (gal.length > 1) {
+        gal.forEach((g, idx) => {
+          const b = document.createElement('button'); b.type = 'button'; b.className = 'lb-thumb' + (idx === lbIdx ? ' active' : '');
+          const tImg = document.createElement('img'); tImg.src = assetUrl(g.src); tImg.alt = g.caption;
+          b.appendChild(tImg);
+          b.onclick = () => { lbIdx = idx; renderLb(); };
+          lbThumbs.appendChild(b);
+        });
+      }
+    }
+    function openLightbox(key, idx = 0) { lbKey = key; lbIdx = idx; renderLb(); lightbox.classList.add('open'); lightbox.setAttribute('aria-hidden', 'false'); document.body.classList.add('modal-open'); }
+    const closeLb = () => { lightbox.classList.remove('open'); lightbox.setAttribute('aria-hidden', 'true'); if (!modal.classList.contains('open')) document.body.classList.remove('modal-open'); };
+    document.getElementById('lbPrev').addEventListener('click', () => { const g = PROJECT_GALLERIES[lbKey]; lbIdx = (lbIdx - 1 + g.length) % g.length; renderLb(); });
+    document.getElementById('lbNext').addEventListener('click', () => { const g = PROJECT_GALLERIES[lbKey]; lbIdx = (lbIdx + 1) % g.length; renderLb(); });
+    document.getElementById('closeLightbox').addEventListener('click', closeLb);
+    lightbox.addEventListener('click', e => { if (e.target === lightbox) closeLb(); });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') { if (lightbox.classList.contains('open')) closeLb(); else if (modal.classList.contains('open')) closeProjectModal(); }
+      if (lightbox.classList.contains('open')) { if (e.key === 'ArrowLeft') document.getElementById('lbPrev').click(); if (e.key === 'ArrowRight') document.getElementById('lbNext').click(); }
+    });
+
+    // 8. TOAST, COPIE & RÉCEPTION DES OFFRES PAR E-MAIL
+    const toast = document.getElementById('toast');
+    let toastTimer;
+    function showToast(txt) { toast.textContent = txt; toast.classList.add('show'); clearTimeout(toastTimer); toastTimer = setTimeout(() => toast.classList.remove('show'), 2500); }
+    document.getElementById('copyEmail').addEventListener('click', e => {
+      navigator.clipboard.writeText(e.target.dataset.email).then(() => {
+        e.target.textContent = 'Copié !'; showToast('E-mail copié dans le presse-papiers');
+        setTimeout(() => e.target.textContent = 'Copier', 1800);
+      });
+    });
+
+    function buildContactPayload() {
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const offerType = document.getElementById('offerType').value;
+      const rawSubject = document.getElementById('subject').value.trim();
+      const message = document.getElementById('message').value.trim();
+      const subject = `[${offerType}] ${rawSubject || 'Nouvelle opportunité'}`;
+      const body = `Type d'opportunité : ${offerType}\nNom / Organisme : ${name}\nE-mail de réponse : ${email}\n\n${message}`;
+      return { name, email, offerType, subject, body };
+    }
+
+    document.getElementById('copyMsgBtn').addEventListener('click', () => {
+      const { subject, body } = buildContactPayload();
+      navigator.clipboard.writeText(`À : ${CONTACT_EMAIL}\nObjet : ${subject}\n\n${body}`).then(() => {
+        showToast('Offre copiée ! Vous pouvez la coller dans votre messagerie.');
+      });
+    });
+
+    document.getElementById('gmailFallbackBtn').addEventListener('click', () => {
+      const { subject, body } = buildContactPayload();
+      const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(CONTACT_EMAIL)}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      window.open(gmailUrl, '_blank', 'noopener,noreferrer');
+    });
+
+    const contactForm = document.getElementById('contactForm');
+    const formStatus = document.getElementById('formStatus');
+    const submitBtn = document.getElementById('submitBtn');
+
+    contactForm.addEventListener('submit', async e => {
+      e.preventDefault();
+      const payload = buildContactPayload();
+
+      if (FORM_ENDPOINT.trim()) {
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Envoi en cours...';
+        formStatus.style.color = 'var(--copper)';
+        formStatus.textContent = 'Transmission vers la boîte mail...';
+        try {
+          const res = await fetch(FORM_ENDPOINT, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+            body: JSON.stringify({
+              name: payload.name,
+              email: payload.email,
+              _replyto: payload.email,
+              _subject: payload.subject,
+              offerType: payload.offerType,
+              message: payload.message
+            })
+          });
+          if (res.ok) {
+            formStatus.style.color = 'var(--cypress)';
+            formStatus.textContent = '✓ Votre message a bien été transmis à azizyoussef724@gmail.com.';
+            showToast('Offre envoyée avec succès !');
+            contactForm.reset();
+          } else {
+            throw new Error('HTTP ' + res.status);
+          }
+        } catch (err) {
+          formStatus.style.color = 'var(--copper)';
+          formStatus.textContent = 'Envoi direct indisponible : utilisez le lien Gmail Web ci-dessus ou « Copier le message ».';
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Envoyer l\'offre par e-mail →';
+        }
+      } else {
+        window.location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(payload.subject)}&body=${encodeURIComponent(payload.body)}`;
+        formStatus.style.color = 'var(--copper)';
+        formStatus.textContent = 'Messagerie ouverte (si rien ne s\'ouvre, cliquez sur « Ouvrir directement dans Gmail Web »).';
+      }
+    });
+  </script>
+</body>
+</html>
