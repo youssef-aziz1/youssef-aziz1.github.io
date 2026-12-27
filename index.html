@@ -2200,7 +2200,7 @@
       const message = document.getElementById('message').value.trim();
       const subject = `[${offerType}] ${rawSubject || 'Nouvelle opportunité'}`;
       const body = `Type d'opportunité : ${offerType}\nNom / Organisme : ${name}\nE-mail de réponse : ${email}\n\n${message}`;
-      return { name, email, offerType, subject, body };
+     return { name, email, offerType, rawSubject, subject, message, body };   
     }
 
     document.getElementById('copyMsgBtn').addEventListener('click', () => {
@@ -2239,6 +2239,7 @@
               _replyto: payload.email,
               _subject: payload.subject,
               offerType: payload.offerType,
+              objet: payload.rawSubject,
               message: payload.message
             })
           });
